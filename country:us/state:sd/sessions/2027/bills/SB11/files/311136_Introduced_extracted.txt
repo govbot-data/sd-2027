@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.122.10 102nd Legislative Session 11
+2027 South Dakota Legislature
+Senate Bill 11
+Introduced by: Senator Mehlhaff
+1 An Act to repeal the requirement for the provision of interpreter or translator
+2 services in contested case proceedings.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 1-26-18 be AMENDED:
+5 1-26-18. Opportunity must be afforded to all parties to respond and present
+6 evidence on issues of fact and argument on issues of law or policy. Each agency, upon the
+7 motion of any party, may dispose of any defense or claim:
+8 (1) If the pleadings, depositions, answers to interrogatories, and admissions on file,
+9 together with the affidavits, if any, show that there is no genuine issue as to any
+10 material fact and a party is entitled to a judgment as a matter of law; or
+11 (2) At the close of the evidence offered by the proponent of the defense or claim, if
+12 the agency determines that the evidence offered by the proponent of the defense
+13 or claim is legally insufficient to sustain the defense or claim.
+14 A party to a contested case proceeding may appear in person or by counsel, or
+15 both;, and may be present during the giving of all evidence; may obtain the services of a
+16 translator or interpreter as provided in chapter 19-3, with the translator or interpreter's
+17 compensation fixed, paid, and collected as provided in §§ 1-26-18.4 and 1-26-18.5. The
+18 party or the party's attorney of record may have reasonable opportunity to inspect all
+19 documentary evidence, examine and cross-examine witnesses, present evidence in
+20 support of the party's interest, and issue subpoenas to compel attendance of witnesses
+21 and production of evidence on the party's behalf.
+22 Section 2. That § 1-26-18.4 be REPEALED.
+23 When a witness or party needs a language interpreter or translator in a contested
+24 case proceeding, the agency required by law to determine the matter, as referenced in
+25 subdivision 1-26-1(2), shall procure and appoint a disinterested interpreter or translator.
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.122.10 2 11
+1 The agency shall compensate the interpreter or translator for reasonable and just services
+2 provided in the proceeding. The payment for the services of the interpreter or translator
+3 must be made from moneys appropriated for the operation of the agency.
+4 Section 3. That § 1-26-18.5 be REPEALED.
+5 The prevailing party in a contested case proceeding may recover expenditures, for
+6 interpreter or translator services necessarily incurred in gathering and procuring evidence
+7 or bringing the contested case, which are not otherwise covered pursuant to § 1-26-18.4.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

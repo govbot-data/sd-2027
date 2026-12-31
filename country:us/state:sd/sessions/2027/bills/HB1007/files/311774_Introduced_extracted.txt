@@ -1,0 +1,203 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.179.13 102nd Legislative Session 1007
+2027 South Dakota Legislature
+House Bill 1007
+Introduced by: The Chair of the Committee on Health and Human Services at the request of the Department of Health
+1 An Act to revise county and municipal requirements regarding the medical cannabis
+2 program.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 34-20G-55 be AMENDED:
+5 34-20G-55. Not later than ninety days after receiving an application for a medical
+6 cannabis establishment, the department shall register the prospective medical cannabis
+7 establishment and issue a registration certificate and a random ten-digit alphanumeric
+8 identification number if all of the following conditions are satisfied:
+9 (1) The prospective medical cannabis establishment has submitted all of the following:
+10 (a) The application fee;
+11 (b) An application, including containing:
+12 (i) The legal name of the prospective medical cannabis establishment;
+13 (ii) The physical address of the prospective medical cannabis
+14 establishment that, which is not within one thousand feet of a public
+15 or private school existing before the date of the medical cannabis
+16 establishment application;
+17 (iii) The name and date of birth of each principal officer and board
+18 member of the proposed medical cannabis establishment; and
+19 (iv) Any additional information requested by the department; and
+20 (c) Operating procedures consistent with rules for oversight of the proposed
+21 medical cannabis establishment, including procedures to ensure accurate
+22 record keeping and adequate security measures;
+23 (d) If the city or county where the proposed medical cannabis establishment
+24 would be located has enacted zoning restrictions, a sworn statement
+25 certifying that the proposed medical cannabis establishment does not
+26 violate the restrictions;
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.179.13 2 1007
+1 (e) If the city or county where the proposed medical cannabis establishment
+2 requires a local registration, license, or permit, a copy of the registration,
+3 license, or permit;
+4 (2) None of the principal officers or board members of the prospective establishment
+5 has served as a principal officer or board member for a medical cannabis of an
+6 establishment that has had its registration certificate revoked;
+7 (3) None of the principal officers or board members is under twenty-one years of age;
+8 and
+9 (4) At least one principal officer is a resident of this state.
+10 This chapter does not authorize an establishment to operate in violation of any
+11 applicable ordinance.
+12 Section 2. That § 34-20G-56 be AMENDED:
+13 34-20G-56. If the governing body of a county has enacted a numerical limit on
+14 the number of medical cannabis establishments in the county and a greater number of
+15 applicants seek registration, the department shall solicit and consider input from the
+16 county as to may establish by ordinance a method for determining its preference for
+17 registration.
+18 If the governing body of a municipality has enacted a numerical limit on the number
+19 of medical cannabis establishments in the municipality, and a greater number of applicants
+20 seek registration, the department shall solicit and consider input from the municipality as
+21 to may establish by ordinance a method for determining its preference for registration.
+22 Section 3. That § 34-20G-58 be AMENDED:
+23 34-20G-58. The governing body of a municipality may enact an ordinance not in
+24 conflict with this chapter, regardless of whether it has enacted a zoning ordinance
+25 pursuant to title 11, imposing:
+26 (1) Restrictions on a medical cannabis establishment to govern the time, place, and
+27 manner of operation;
+28 (2) A limit on the number of medical cannabis establishments in the municipality;
+29 (3) Reasonable setback requirements;
+30 (4) Limitations on the proximity of a medical cannabis an establishment to:
+31 (a) Any sensitive land-use area, including a childcare facility, park, public
+32 service facility, recreational facility, religious facility, school, and any
+33 location frequented by individuals under the age of twenty-one; or
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.179.13 3 1007
+1 (b) Any other medical cannabis establishment;
+2 (5) Requirements for a medical cannabis an establishment to obtain a local license,
+3 permit, or registration to operate;
+4 (6) Method for determining preference for registration if a greater number of applicants
+5 seek registration than the numerical limit on the number of establishments set by
+6 the municipality; or
+7 (6)(7) Reasonable fees for any local license, permit, or registration.
+8 The governing body of a county may enact an ordinance governing all matters set
+9 forth in this section. The county ordinance applies throughout its jurisdiction, except within
+10 the boundaries of a municipality that has enacted an ordinance in accordance with this
+11 section.
+12 A county or municipality may impose a civil penalty for the violation of an ordinance
+13 enacted in accordance with this section.
+14 Section 4. That § 34-20G-72 be AMENDED:
+15 34-20G-72. The department shall promulgate rules pursuant to chapter 1-26:
+16 (1) Establishing the form and content of registration and renewal applications
+17 submitted under this chapter and include the notice requirements set forth in § 34-
+18 20G-28.1;
+19 (2) Establishing a system to numerically score competing medical cannabis
+20 establishment applicants, in cases where more applicants apply than are allowed
+21 by the local government, that includes analysis of:
+22 (a) The preference of the local government;
+23 (b) In the case of dispensaries, the suitability of the proposed location and its
+24 accessibility for patients;
+25 (c) The character, veracity, background, qualifications, and relevant experience
+26 of principal officers and board members; and
+27 (d) The business plan proposed by the applicant, that in the case of a cultivation
+28 facility or dispensary shall include the ability to maintain an adequate supply
+29 of cannabis, plans to ensure safety and security of patrons and the
+30 community, procedures to be used to prevent diversion, and any plan for
+31 making cannabis available to low-income registered qualifying patients;
+32 (3) Governing the manner in which the department shall consider applications for and
+33 renewals of registry identification cards, that may include creating a standardized
+34 written certification form;
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.179.13 4 1007
+1 (4)(3) Governing medical cannabis establishments to ensure the health and safety of
+2 qualifying patients and prevent diversion and theft without imposing an undue
+3 burden or compromising the confidentiality of a cardholder, including:
+4 (a) Oversight requirements;
+5 (b) Record-keeping requirements;
+6 (c) Security requirements, including lighting, physical security, and alarm
+7 requirements;
+8 (d) Health and safety regulations, including restrictions on the use of pesticides
+9 that are injurious to human health;
+10 (e) Standards for the manufacture of cannabis products and both the indoor
+11 and outdoor cultivation of cannabis by a cultivation facility;
+12 (f) Requirements for the transportation and storage of cannabis by a medical
+13 cannabis an establishment;
+14 (g) Employment and training requirements, including requiring that each
+15 medical cannabis establishment create an identification badge for each
+16 agent;
+17 (h) Standards for the safe manufacture of cannabis products, including extracts
+18 and concentrates;
+19 (i) Restrictions on the advertising, signage, and display of medical cannabis,
+20 provided that the restrictions may not prevent appropriate signs on the
+21 property of a dispensary, listings in business directories including phone
+22 books, listings in marijuana-related or medical publications, or the
+23 sponsorship of health or not-for-profit charity or advocacy events;
+24 (j) Requirements and procedures for the safe and accurate packaging, labeling,
+25 distribution, and tracking of medical cannabis;
+26 (k) Certification standards for testing facilities, including requirements for
+27 equipment and qualifications for personnel; and
+28 (l) Requirements for samples of cannabis and cannabis products submitted to
+29 testing facilities, including batch sizes to not exceed fifty pounds of cannabis
+30 intended for retail sale, batch sizes for homogenous cannabis products
+31 intended for retail sale, and procedures to ensure representative sampling;
+32 (5)(4) Establishing procedures for the suspension and termination of the registry
+33 identification cards of cardholders who commit multiple or serious violations of this
+34 chapter;
+35 (6)(5) Establishing procedures for:
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.179.13 5 1007
+1 (a) The imposition of fines, not to exceed ten thousand dollars per inspection,
+2 on a medical cannabis an establishment that is found to have committed
+3 multiple or serious violations of this chapter; and
+4 (b) The probation, suspension, and termination of the registration certificate of
+5 a medical cannabis an establishment that commits multiple or serious
+6 violations of this chapter;
+7 (7)(6) Establishing labeling requirements for cannabis and cannabis products, including
+8 requiring cannabis product labels to include the following:
+9 (a) The length of time it typically takes for a product to take effect;
+10 (b) Disclosing ingredients and possible allergens;
+11 (c) A nutritional fact panel; and
+12 (d) Requiring that edible cannabis products be clearly identifiable, when
+13 practicable, with a standard symbol indicating that it contains cannabis;
+14 (8)(7) Establishing procedures for the registration of nonresident cardholders and the
+15 cardholder's designation of no more than two dispensaries, which shall require the
+16 submission of:
+17 (a) A practitioner's statement confirming that the patient has a debilitating
+18 medical condition; and
+19 (b) Documentation demonstrating that the nonresident cardholder is allowed to
+20 possess cannabis or cannabis preparations in the jurisdiction where the
+21 nonresident cardholder resides;
+22 (9)(8) Establishing the amount of cannabis products, including the amount of
+23 concentrated cannabis, each cardholder and nonresident cardholder may possess;
+24 and
+25 (10)(9) Establishing application and renewal fees for registration certificates, not to
+26 exceed twenty thousand dollars, with this upper limit adjusted annually for
+27 inflation, with the total fees collected sufficient to offset all costs related to program
+28 implementation and administration; and
+29 (11)(10) Establishing application and renewal fees for registry identification cards and
+30 nonresident cardholder registration as follows:
+31 (a) Using a sliding scale of patient application and renewal fees based upon a
+32 qualifying patient's household income;
+33 (b) The fees charged to qualifying patients, nonresident cardholders, and
+34 caregivers may not be greater than the costs of processing the application
+35 and issuing a registry identification card or registration; and
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.179.13 6 1007
+1 (c) The department may accept donations from private sources to reduce
+2 application and renewal fees.
+3 A violation of a required or prohibited action under any rule authorized by this
+4 section is a Class 2 misdemeanor.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

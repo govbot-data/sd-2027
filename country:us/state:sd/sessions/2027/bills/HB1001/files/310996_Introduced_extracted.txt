@@ -1,0 +1,23 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.105.18 102nd Legislative Session 1001
+2027 South Dakota Legislature
+House Bill 1001
+Introduced by: The Chair of the Committee on Commerce and Energy at the request of the Public Utilities Commission
+of the State of South Dakota
+1 An Act to revise the payment date for the public utilities and telecommunications
+2 companies gross receipt tax.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 49-1A-5 be AMENDED:
+5 49-1A-5. The tax levied by pursuant to this chapter is due and payable to the
+6 state treasurer on July fifteenth June thirtieth of each year.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

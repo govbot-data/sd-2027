@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.166.17 102nd Legislative Session 17
+2027 South Dakota Legislature
+Senate Bill 17
+Introduced by: The Chair of the Senate Committee on Appropriations at the request of the Department of Agriculture
+and Natural Resources
+1 An Act to make an appropriation for the provision of grants to reduce nitrogen oxide
+2 air emissions from mobile sources.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 34A-1-64 be AMENDED:
+5 34A-1-64. Any funds moneys received by the this state from the mitigation fund
+6 shall as defined in § 34A-1-63 must be deposited into the clean air act settlement fund
+7 that is hereby created. The funds shall be Moneys in the clean air act settlement fund
+8 must be administered by the secretary for the purpose of facilitating the improvement and
+9 protection of the ambient air quality throughout the state by reducing nitrogen oxide air
+10 emissions from mobile sources pursuant to a beneficiary mitigation plan developed by the
+11 department and approved by the board. The department's administrative costs of
+12 implementing the mitigation fund will this section must be paid from the clean air act
+13 settlement fund through the air quality subfund established in § 34A-1-59. Any interest
+14 earned on the clean air act settlement fund shall moneys must be returned to the
+15 mitigation fund.
+16 Section 2. There is appropriated $2,500,000 in other fund expenditure authority from the
+17 clean air act settlement fund to the Department of Agriculture and Natural Resources, for
+18 providing grants to eligible recipients for the reduction of nitrogen oxide air emissions from
+19 mobile sources throughout this state.
+20 Section 3. The secretary of agriculture and natural resources shall approve vouchers, and
+21 the state auditor shall draw warrants to pay expenditures authorized in this Act.
+22 Section 4. Any amounts appropriated in this Act not lawfully expended or obligated by June
+23 30, 2032, shall revert in accordance with the procedures prescribed in chapter 4-8.
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.166.17 2 17
+1 Section 5. This Act is effective beginning June 30, 2027.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

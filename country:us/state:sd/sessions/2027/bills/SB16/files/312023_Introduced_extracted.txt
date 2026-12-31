@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.160.15 102nd Legislative Session 16
+2027 South Dakota Legislature
+Senate Bill 16
+Introduced by: The Chair of the Committee on Agriculture and Natural Resources at the request of the Department
+of Agriculture and Natural Resources
+1 An Act to extend the availability of moneys appropriated for the revision process of
+2 the Black Hills National Forest Land and Resource Management Plan.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That 2023 Session Laws, chapter 201, § 4 be AMENDED:
+5 Section 4. Any amounts appropriated in this Act not lawfully expended or obligated
+6 by June 30, 2031, shall revert in accordance with the procedures prescribed in chapter 4-
+7 8.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

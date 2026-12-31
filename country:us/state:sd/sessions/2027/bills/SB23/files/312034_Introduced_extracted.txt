@@ -1,0 +1,363 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.426.17 102nd Legislative Session 23
+2027 South Dakota Legislature
+Senate Bill 23
+Introduced by: The Chair of the Committee on Agriculture and Natural Resources at the request of the Department
+of Agriculture and Natural Resources
+1 An Act to revise petition requirements for certain actions regarding mining, oil, and
+2 gas.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 45-6B-3 be AMENDED:
+5 45-6B-3. Terms used in this chapter mean:
+6 (1) "Abandoned mined lands," lands that were mined for noncoal minerals and
+7 materials and for which there is no continuing reclamation responsibility or
+8 responsibility for other remedial action under state or federal laws;
+9 (2) "Affected land," land from which overburden is to be or has been removed and land
+10 upon which overburden, waste rock, mine spoil, or mill tailings is to be or has been
+11 deposited; land which that is disturbed by the building of access roads, railroad
+12 loops, warehouses, storage areas, or other support facilities for the purpose of
+13 mining or milling; and land affected by surface subsidence, unstable slopes, and
+14 other surface effects caused by underground mine workings;
+15 (3)(2) "Aggrieved person," any person who demonstrates a personal, justiciable interest
+16 that is to be harmed by an application or permitting decision made pursuant to this
+17 chapter;
+18 (3) "Aquifer," a water-bearing bed or stratum of permeable rock, sand, or gravel
+19 capable of yielding usable quantities of water to wells or springs;
+20 (4) "Black Hills," Lawrence County south of Interstate Highway 90, Meade County west
+21 and south of Interstate Highway 90 and Pennington and Custer Counties west of
+22 South Dakota Highway 79;
+23 (5) "Board," the Board of Minerals and Environment;
+24 (6)(5) "Department," the Department of Agriculture and Natural Resources;
+25 (7)(6) "Development," the work performed in relation to a deposit, following the
+26 exploration required to prove minerals are in existence exist in commercial
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.426.17 2 23
+1 quantities but before production activities, aimed at preparing the site for mining,
+2 defining further the ore deposit by drilling or other means, conducting pilot plant
+3 operations, and constructing roads or ancillary facilities;
+4 (8)(7) "Life of the mine permit," a permit to conduct a mining operation which is in
+5 effect if:
+6 (a) An operator continues to engage in the extraction of minerals and complies
+7 with the provisions of this chapter;
+8 (b) Mineral reserves are shown by the operator to remain in the mining
+9 operation and the operator plans to, or does, temporarily cease production
+10 for one hundred eighty days or more if the operator files a notice thereof
+11 with the board stating the reasons for nonproduction, a plan for ceasing
+12 production for one hundred eighty days or more if the operator files a notice
+13 thereof with the board stating the reasons for nonproduction, a plan for the
+14 resumption of production, and the measures taken to comply with
+15 reclamation and other necessary activities as established by the board to
+16 maintain the mine in a nonproducing state. The requirement of a notice of
+17 temporary cessation does not apply to operators who resume operating
+18 within one year and have included, in their permit applications, a statement
+19 following the exploration required to prove minerals are in existence in that
+20 the affected lands are to be used for less than one hundred eighty days per
+21 year;
+22 (c) Production is resumed within five years of the date production ended, or
+23 the operator files a report requesting an extension of the period of
+24 temporary cessation of production with the board stating the reasons for
+25 the continuation of nonproduction and those factors necessary to, and the
+26 operator's plans for, resumption of production. A temporary cessation of
+27 production may not be continued for more than ten years without
+28 terminating the operation and fully complying with the reclamation
+29 requirements of this chapter.
+30 A life of the mine permit includes that period of time after cessation of production
+31 necessary to complete reclamation of affected lands, until the board releases, in
+32 writing, the operator from further reclamation obligations regarding the affected
+33 land, declares the mining operation terminated, and releases the surety thereon;
+34 (9)(8) "Milling," the beneficiation of a mined material from its natural occurrence in ore;
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.426.17 3 23
+1 (10)(9) "Mineral," a substance with economic value, whether organic or inorganic, that
+2 can be extracted from the earth, other than the following: water, oil, gas, sand,
+3 gravel, or rock to be crushed and used in construction, pegmatite minerals, or
+4 limestone, sand, gypsum, shale, or iron ore used in the process of making cement;
+5 (11)(10) "Mining operation," the development or extraction of a mineral from its natural
+6 occurrence on affected land. The term includes surface mining and surface
+7 operation, in situ mining, the reprocessing of tailings piles, the disposal of refuse
+8 from underground mining, milling and processing located on the land described in
+9 the application for a mining permit, and stand-alone milling and processing facilities
+10 utilizing chemical or biological leaching agents. The term does not include
+11 extraction of sand, gravel, or rock to be crushed and used in construction,
+12 exploration activities, bulk sampling, the exploration and extraction of natural
+13 petroleum in a liquid or gaseous state by means of wells or pipe, borrow excavation
+14 for embankments, or the extraction of geothermal resources;
+15 (12)(11) "Operator," any person, firm, partnership, limited liability company,
+16 association, or corporation or any department, division or agency of federal, state,
+17 county, or municipal government engaged in or controlling a mining operation;
+18 (13)(12) "Overburden," all of the earth and other materials which are disturbed or
+19 removed, in the original state, or as it exists after removal from its natural state
+20 in the process of surface mining;
+21 (14)(13) "Personal, justiciable interest," a legally protected interest relating to a legal
+22 right, duty, privilege, power, or economic interest that is particularized, actual or
+23 imminent, and unique or different from an interest held by the general public;
+24 (14) "Reclamation," the employment during and after a mining operation of procedures
+25 reasonably designed to minimize as much as practicable the disruption from the
+26 mining operation and to provide for the rehabilitation of affected land through the
+27 rehabilitation of plant cover, soil stability, water resources, or other measures
+28 appropriate to the subsequent beneficial use of such mined and reclaimed lands;
+29 (15) "Surface mining," the mining of minerals by removing the overburden lying above
+30 such deposits and mining directly from the deposits thereby exposed. The term
+31 includes or mining directly from such deposits where there is no overburden and
+32 such practices as open cut mining, open pit mining, strip mining, placer mining,
+33 quarrying, and dredging;
+34 (16) "Surface mining disturbed land," land from:
+35 (a) From which overburden has been removed, land upon;
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.426.17 4 23
+1 (b) Upon which overburden, waste rock, mine spoil, or mill tailings have been
+2 deposited, land mined which;
+3 (c) That has been mined and has no overburden,;
+4 (d) Upon which heap leach pads are constructed, and; or
+5 (e) Upon which process ponds are constructed; and
+6 (17) "Tailings," the discharged valueless product of a beneficiation process.
+7 Section 2. That a NEW SECTION be added to chapter 45-6B:
+8 Public notices regarding any mine permit application, department recommendation
+9 on a mine permit application, or appeal of a special, exceptional, critical, or unique lands
+10 determination made under this chapter must state that an aggrieved person may
+11 participate in any hearing held on the application, recommendation, or appeal only if a
+12 petition is timely filed that contains the information required by section 3 of this Act.
+13 Section 3. That a NEW SECTION be added to chapter 45-6B:
+14 A petition as described in section 2 of this Act must contain:
+15 (1) A statement alleging any project resulting from the approval of the mine permit
+16 application or issuance of the permit may cause an injury to a personal, justiciable
+17 interest held by the petitioner;
+18 (2) A description, with specificity, of the personal, justiciable interest held by the
+19 petitioner;
+20 (3) A description as to how the identified personal, justiciable interest is to be harmed
+21 by any project resulting from approval of the mine permit application or issuance
+22 of the permit being challenged; and
+23 (4) A statement demonstrating that the alleged injury concerns a matter within the
+24 regulatory authority of the board.
+25 Section 4. That § 45-6B-56 be AMENDED:
+26 45-6B-56. Except as provided in subsection 45-6B-3(6)(b) 45-6B-3(7)(b), the
+27 operator shall annually file on the anniversary date of the permit a notice of intent to
+28 continue mining operations. The notice of intent shall contain an annual fee of fifty dollars
+29 and comply with the reporting requirements of § 45-6B-36.
+30 Section 5. That § 45-6B-81 be AMENDED:
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.426.17 5 23
+1 45-6B-81. The board may promulgate rules, pursuant to chapter 1-26, to:
+2 (1) Establish the procedure for filing and departmental review of mining permit
+3 applications;
+4 (2) Establish the procedure for amending mining permits;
+5 (3) Establish the procedure for transfer of permits;
+6 (4) Provide for the reclamation of mills proposed to be operated in conjunction with a
+7 mining operation;
+8 (5) Establish the prehearing procedure for determining the type of reclamation to be
+9 performed on affected land;
+10 (6) Establish the minimum requirements for each type of reclamation;
+11 (7) Establish the reclamation activities required to be performed concurrent with
+12 mining activity;
+13 (8) Establish the procedure to address reclamation before or during a temporary
+14 cessation of mining activity, pursuant to subdivision 45-6B-3(6) 45-6B-3(7);
+15 (9) Establish the procedure for determining special, exceptional, critical, or unique
+16 land, in accordance with § 45-6B-33;
+17 (10) Establish the requirements for construction, operation, monitoring, and closure of
+18 uranium and other mineral mines using in situ leach processes; and
+19 (11) Establish the procedure for posting and monitoring financial assurance.
+20 Section 6. That § 45-6B-88 be AMENDED:
+21 45-6B-88. The board, by rules adopted in compliance with chapter 1-26, shall
+22 provide for the issuance, suspension, revocation, and renewal of any permits required
+23 under this chapter. Procedures shall provide for a recommendation on such permit by the
+24 secretary with an opportunity for a contested case hearing by the board on its own motion
+25 or upon protest by the applicant or any aggrieved person. If the recommendation of the
+26 secretary is not contested, that recommendation shall become a final determination on
+27 the application. If an uncontested recommendation is for approval or conditional approval
+28 of the application, the permit shall be issued by the secretary consistent with his
+29 recommendation.
+30 Section 7. That § 45-6D-3 be AMENDED:
+31 45-6D-3. Terms used in this chapter mean:
+32 (1) "Affected land," the surface area disturbed by reason of the building of access roads
+33 or trails, leveling drill sites, storage areas, containment ponds, or other support
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.426.17 6 23
+1 facilities for the purpose of exploration, including the land affected by surface
+2 subsidence;
+3 (2) "Aggrieved person," any person who demonstrates a personal, justiciable interest
+4 that is to be harmed by an application or permitting decision made pursuant to this
+5 chapter;
+6 (3) "Aquifer," a water bearing bed or stratum of permeable rock, sand, or gravel
+7 capable of yielding usable quantities of water to wells or springs;
+8 (3)(4) "Board," Board of Minerals and Environment;
+9 (4)(5) "Bulk samples," the removal of not more than five thousand tons of mineralized
+10 material by means of a shaft, adit, or test open pit to determine the economic
+11 feasibility of conducting a mining operation;
+12 (5)(6) "Department," Department of Agriculture and Natural Resources;
+13 (6)(7) "Operator," any person, firm, partnership, limited liability company, association, or
+14 corporation, or any department, division, or agency of federal, state, county, or
+15 municipal government engaged in or controlling a uranium exploration operation;
+16 (7)(8) "Personal, justiciable interest," a legally protected interest relating to a legal right,
+17 duty, privilege, power, or economic interest that is particularized, actual or
+18 imminent, and unique or different from an interest held by the general public;
+19 (9) "Reclamation," the employment during and after a uranium exploration operation
+20 of procedures reasonably designed to minimize the disruption from the uranium
+21 exploration operation and to provide for the rehabilitation of plant cover, soil
+22 stability, water resources, or other measures appropriate to the subsequent
+23 beneficial use of such the explored land;
+24 (8)(10) "Test hole," a well, core hole, core test, observation well, or other well drilled
+25 from the surface to determine the presence of uranium or uranium resources;
+26 (9) "Uranium," the chemical element "u";
+27 (10)(11) "Uranium exploration operation," the act of searching for or investigating a
+28 uranium deposit, including sinking shafts, tunneling, drilling test holes, digging
+29 pits, or cuts or other works for the purpose of extracting samples, including bulk
+30 samples, before commencement of development or extraction operations and test
+31 facilities to prove the commercial grade of a uranium deposit. The term does not
+32 include those activities which that cause very little or no surface disturbance, such
+33 as airborne surveys and photographs, use of instruments or devices which are hand
+34 carried or otherwise transported over the surface to make magnetic, radioactive,
+35 or other tests and measurements, boundary or claim surveying, location work,
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.426.17 7 23
+1 annual assessment work required to maintain the validity of a mineral claim or any
+2 other work which that causes no greater land disturbance than is caused by
+3 ordinary lawful use of the land by persons not exploring for uranium deposits.
+4 Section 8. That a NEW SECTION be added to chapter 45-6D:
+5 Public notices regarding any application or permitting decision made under this
+6 chapter must state that an aggrieved person may participate in any hearing held on an
+7 application or permit only if a petition is timely filed that contains the information required
+8 by section 9 of this Act.
+9 Section 9. That a NEW SECTION be added to chapter 45-6D:
+10 A petition opposing approval of an application or issuance of a permit under this
+11 chapter must include:
+12 (1) A statement alleging any project resulting from approval of the application or
+13 issuance of the permit may cause an injury to a personal, justiciable interest held
+14 by the petitioner;
+15 (2) A description, with specificity, of the personal, justiciable interest held by the
+16 aggrieved party;
+17 (3) A description as to how the identified personal, justiciable interest is to be harmed
+18 by any project resulting from the application or permitting decision that is being
+19 challenged; and
+20 (4) A statement demonstrating that the alleged injury concerns a matter within the
+21 regulatory authority of the board.
+22 Section 10. That § 45-9-2 be AMENDED:
+23 45-9-2. Terms used in this chapter mean:
+24 (1) "Aggrieved person," any person who demonstrates a personal, justiciable interest
+25 that is to be harmed by an application or permitting decision made pursuant to this
+26 chapter;
+27 (2) "Board," the Board of Minerals and Environment;
+28 (2)(3) "Condensate," liquid hydrocarbons that were originally in the gaseous phase in the
+29 reservoir;
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.426.17 8 23
+1 (3)(4) "Developed area," a spacing unit on which a well has been completed that is
+2 capable of producing oil or gas, or the acreage that is otherwise attributed to a well
+3 by the board for allowable purposes;
+4 (4)(5) "Field," the general area underlaid by one or more pools;
+5 (5)(6) "Gas," all natural gas and all other fluid hydrocarbons not defined in subdivision
+6 (7)(8) as oil, including condensate because it originally was in the gaseous phase
+7 in the reservoir;
+8 (6)(7) "Just and equitable share of the production," as to each person, that part of the
+9 authorized production from the pool that is substantially in the proportion that the
+10 amount of recoverable oil or gas or both in the developed area of the person's tract
+11 or tracts in the pool bears to the recoverable oil or gas or both in the total of the
+12 developed areas of the pool;
+13 (7)(8) "Oil," crude petroleum oil and other hydrocarbons regardless of gravity that are
+14 produced at the wellhead in liquid form, but not liquid hydrocarbons that were
+15 originally in a gaseous phase in the reservoir;
+16 (8)(9) "Owner," the person who has the right to drill into and produce from a pool and to
+17 appropriate the oil or gas the person produces from the pool;
+18 (9)(10) "Person," any natural person, corporation, limited liability company,
+19 association, partnership, receiver, trustee, personal representative, guardian,
+20 fiduciary, or other representative of any kind, including any department, agency,
+21 or instrumentality of the state or of any governmental subdivision of the state;
+22 (10)(11) "Personal, justiciable interest," a legally protected interest relating to a legal
+23 right, duty, privilege, power, or economic interest that is particularized, actual or
+24 imminent, and unique or different from an interest held by the general public;
+25 (12) "Pool," an underground reservoir containing a common accumulation of oil or gas
+26 or both; each zone of a structure that is completely separated from any other zone
+27 in the same structure is a pool;
+28 (11)(13) "Premises," the surface property of the landowner or lessee, both real and
+29 personal, and the ingress to and the egress from the real property;
+30 (12)(14) "Producer," the owner of a well or wells capable of producing oil or gas or both;
+31 (13)(15) "Product," any commodity made from oil or gas, including refined crude oil,
+32 crude tops, topped crude, processed crude, processed crude petroleum, residue
+33 from crude petroleum, cracking stock, uncracked fuel oil, fuel oil, treated crude oil,
+34 gas oil, residuum, casinghead gasoline, natural gas, gasoline, kerosene, benzene,
+35 wash oil, waste oil, blended gasoline, lubricating oil, blends or mixtures of oil with
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.426.17 9 23
+1 one or more liquid products or by-products derived from oil or gas, and blends or
+2 mixtures of two or more liquid products or by-products derived from oil or gas;
+3 (14)(16) "Protect correlative rights," the action or regulation by the board affords a
+4 reasonable opportunity to each person so entitled to recover or receive the oil or
+5 gas in the person's tract or tracts or the equivalent, without being required to drill
+6 unnecessary wells or to incur other unnecessary expense to recover or receive such
+7 oil or gas or its equivalent; and
+8 (15)(17) "Waste,":
+9 (a) Physical waste, as that term is generally understood in the oil and gas
+10 industry;
+11 (b) The inefficient, excessive, or improper use of, or the unnecessary
+12 dissipation of reservoir energy;
+13 (c) The inefficient storing of oil or gas;
+14 (d) The drilling of unnecessary wells;
+15 (e) The locating, spacing, drilling, equipping, operating, or producing of any oil
+16 or gas well or wells in a manner that causes, or tends to cause, reduction
+17 in the quantity of oil or gas ultimately recoverable from a pool under prudent
+18 and proper operations, or that causes or tends to cause unnecessary or
+19 excessive surface loss or destruction of oil or gas; and
+20 (f) The underground or above ground waste in the production or storage of oil
+21 or gas, however caused, and whether or not defined in other subdivisions
+22 of this section.
+23 Section 11. That § 45-9-56 be AMENDED:
+24 45-9-56. The Board of Minerals and Environment may act upon its own motion or
+25 upon the petition of any interested aggrieved person.
+26 Section 12. That § 45-9-73 be AMENDED:
+27 45-9-73. The board, by rules adopted in compliance with chapter 1-26, may
+28 provide for the issuance, suspension, revocation, and renewal of any permits required
+29 under this chapter. Procedures shall provide for a recommendation on such permit by the
+30 secretary with an opportunity for a contested case hearing by the board on its own motion
+31 or upon protest by the applicant or any aggrieved person. If the recommendation of the
+32 secretary is not contested, that recommendation shall become a final determination on
+33 the application. If an uncontested recommendation is for approval or conditional approval
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.426.17 10 23
+1 of the application, the permit shall be issued by the secretary consistent with the
+2 secretary's recommendation.
+3 Section 13. That a NEW SECTION be added to chapter 45-9:
+4 Public notices regarding any application or permitting decision made under this
+5 chapter must state that an aggrieved person may participate in any hearing held on an
+6 application or permit only if a petition is timely filed that contains the information required
+7 by section 14 of this Act.
+8 Section 14. That a NEW SECTION be added to chapter 45-9:
+9 A petition opposing an application or issuance of a permit under this chapter must
+10 include:
+11 (1) A statement alleging any project resulting from the approval of the application or
+12 issuance of the permit may cause an injury to a personal, justiciable interest held
+13 by the petitioner;
+14 (2) A description, with specificity, of the personal, justiciable interest held by the
+15 aggrieved party;
+16 (3) A description as to how the identified personal, justiciable interest is to be harmed
+17 by any project resulting from the application or permitting decision that is being
+18 challenged; and
+19 (4) A statement demonstrating that the alleged injury concerns a matter within the
+20 regulatory authority of the board.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

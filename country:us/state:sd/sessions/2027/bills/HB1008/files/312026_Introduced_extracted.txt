@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.205.11 102nd Legislative Session 1008
+2027 South Dakota Legislature
+House Bill 1008
+Introduced by: The Chair of the Committee on Health and Human Services at the request of the Department of
+Human Services
+1 An Act to eliminate the use of seclusion in facilities for developmentally disabled
+2 persons.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 27B-8-42 be AMENDED:
+5 27B-8-42. The receipt of services and supports pursuant to this chapter does not
+6 operate to deprive any person with a developmental disability of any other rights, benefits,
+7 or privileges,; does not cause the person with a developmental disability to be declared
+8 legally incompetent,; and may not be construed to interfere with the rights and privileges
+9 of parents or guardians regarding the minor child. No agency, community service provider,
+10 facility, school, or person who that receives public funds moneys and provides services to
+11 persons a person with developmental disabilities may engage in the following practices:
+12 (1) Corporal punishment--physical orPhysical abuse or verbal abuse, such as shaking,
+13 screaming, swearing, name calling, or any other activity that would be damaging
+14 to a person's physical well-being or self-respect;
+15 (2) Seclusion--placementPlacement of a person alone in a room or other area from
+16 which egress is prevented except if utilized by the South Dakota Developmental
+17 Center or a community support provider in accordance with §§ 27B-8-52, 27B-8-
+18 54, and 27B-8-56, in a manner that does not comply with the requirements for a
+19 time-out room pursuant to § 27B-8-56; or
+20 (3) Denial of food--preventingPreventing a person from having access to a nutritionally
+21 adequate diet as a means of modifying behavior.
+22 Persons enrolled in residential programs or living units are expected to partake in
+23 meals at a predetermined scheduled time.
+24 No person with a developmental disability receiving services may discipline other
+25 persons with developmental disabilities receiving services, and no community service
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.205.11 2 1008
+1 provider or facility may mistreat, exploit, neglect, or abuse any person with a
+2 developmental disability.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

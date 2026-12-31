@@ -1,0 +1,119 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.209.13 102nd Legislative Session 20
+2027 South Dakota Legislature
+Senate Bill 20
+Introduced by: The Chair of the Committee on Commerce and Energy at the request of the Department of Public
+Safety
+1 An Act to update certain codes and standards pertaining to fire prevention.
+2 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+3 Section 1. That § 13-25-15 be AMENDED:
+4 13-25-15. For new construction after July 1, 2016 2027, any rules adopted by the
+5 Department of Public Safety shall use as a basis for their development must be based
+6 upon the International Building Code, the International Fire Code, and the International
+7 Mechanical Code, 2015 2024 editions, and referenced standards which that may be
+8 modified, amended, or deleted if the secretary finds that strict application of the code is
+9 impractical and, furthermore, that the modification is in conformity with the intent and
+10 purpose of the code or standards.
+11 Section 2. That § 34-29B-2 be AMENDED:
+12 34-29B-2. The State Fire Marshal state fire marshal shall establish a program of
+13 fire prevention, fire investigation, fire training, and public fire education. The secretary of
+14 public safety may Department of Public Safety shall promulgate rules, pursuant to chapter
+15 1-26, to protect the health or safety of persons from fire and like emergencies, based on
+16 codes and standards set forth by the International Building Code, the International Fire
+17 Code, and the International Mechanical Code, 2015 2024 editions, and referenced
+18 standards except such portions as are deleted, modified, or amended, unless. The
+19 secretary may delete, modify, or amend any portion of the codes or standards if the
+20 secretary finds that the strict application of the code or standard is impractical and that
+21 the modification is in conformity with the intent and purpose of the code or standards.
+22 The rules may be adopted in the following areas:
+23 (1) The prevention of fires includingFire safety regulations governing:
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.209.13 2 20
+1 (a) Fire safety regulations governing buildings Buildings used by the general
+2 public, with the exception of health care facilities inspected by the
+3 Department of Health;
+4 (b) Fire safety regulations governing lodging Lodging and eating
+5 establishments;
+6 (c) Fire safety regulations governing multifamily Multifamily residences housing
+7 six or more families. However, if a municipality has adopted regulations
+8 regarding multifamily residences that are in conformity with this chapter,
+9 those regulations are the applicable regulations;
+10 (d) Fire safety regulations governing publicly Publicly owned buildings;
+11 (e) Fire safety regulations governing detention Detention or correctional
+12 facilities, regardless of ownership; and
+13 (f) Fire safety regulations governing day Day care facilities;
+14 (2) The manufacture, transportation, storage, sale, and use of combustible or
+15 flammable liquids or liquefied petroleum gases;
+16 (3) The means and adequacy of exit in case of fire;
+17 (4) The investigation of the cause, origin, and circumstances of fires and explosions;
+18 (5) The maintenance of fire cause and loss records;
+19 (6) The maintenance of a record of fire prevention inspections;
+20 (7) A program of fire service training and public fire education;
+21 (8) The review and approval of plans and specifications to determine compliance with
+22 applicable fire codes and statutes as it pertains to facilities dealing with combustible
+23 or flammable liquids and or liquid petroleum gases; and
+24 (9) The abatement of unsafe buildings or structures regulated by this chapter which
+25 constitute a hazard to safety, health, or public welfare by reason of inadequate
+26 maintenance, dilapidation, obsolescence, fire hazard, disaster, or abandonment.
+27 Section 3. That § 34-38-26 be AMENDED:
+28 34-38-26. Except as otherwise provided in this chapter, aboveground storage
+29 tanks shall must comply with the applicable provisions of chapter 57 of the International
+30 Fire Code, 2015 2024 edition.
+31 Section 4. That § 34-38-29 be AMENDED:
+32 34-38-29. Spill control shall must be provided in accordance with chapter 57 of
+33 the International Fire Code, 2015 2024 edition.
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.209.13 3 20
+1 Section 5. That § 34-38-33 be AMENDED:
+2 34-38-33. Any portion of a tank piping system that is in contact with the soil shall
+3 must be protected from corrosion in accordance with chapter 57 of the International Fire
+4 Code, 2015 2024 edition.
+5 Section 6. That § 34-38-34 be AMENDED:
+6 34-38-34. Delivery operations shall must comply with applicable requirements of
+7 chapter 57 of the International Fire Code, 2015 2024 edition. Dispensing operations shall
+8 must comply with the provisions of chapter 57 of the International Fire Code, 2015 2024
+9 edition.
+10 The delivery vehicle shall must be separated from any aboveground tank by at
+11 least twenty-five feet.
+12 Means shall be providedThe facility owner shall provide means for determining the
+13 liquid level in each tank and this means shall the means must be accessible to the delivery
+14 operator. Provisions shall must be made either to automatically stop the delivery of fuel
+15 to the tank if the liquid level in the tank reaches ninety-five percent capacity or to sound
+16 an audible alarm if the liquid level in the tank reaches ninety percent capacity.
+17 A check valve, gate valve with quick-connect coupling, or a dry-break valve shall
+18 must be installed in the piping at the point where connection and disconnection is made
+19 for delivery from a vehicle to any aboveground tank. This device shall The valve must be
+20 protected against tampering and physical damage.
+21 If the delivery hose is connected directly to the tank, the fill line at the tank shall
+22 must be equipped with a tight-fill device for connecting the hose to the tank.
+23 Section 7. That § 34-38-35 be AMENDED:
+24 34-38-35. For the purpose of implementing this chapter, the department may
+25 promulgate rules, pursuant to chapter 1-26, to protect the health and safety of persons
+26 from fire, explosion, and like emergencies based on codes and standards set forth by the
+27 International Building Code, the International Fire Code, and the International Mechanical
+28 Code, 2015 2024 editions, and referenced standards except such any portions as that are
+29 deleted, modified, or amended.
+30 Section 8. That § 34-38-38 be AMENDED:
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.209.13 4 20
+1 34-38-38. The provisions of this chapter apply to facilities constructed after July
+2 1, 2016 2027. Existing installations shall be are permitted only if, in the opinion of local
+3 and state authorities, the existing installation does not constitute a distinct hazard to life
+4 or property.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

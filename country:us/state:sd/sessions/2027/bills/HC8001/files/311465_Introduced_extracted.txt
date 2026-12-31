@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.412.9 102nd Legislative Session HC8001
+2027 South Dakota Legislature
+House Commemoration 8001
+Introduced by: Representatives Bair and Wittman
+1 A LEGISLATIVE COMMEMORATION honoring the life and legacy of Dolly Parton.
+2 WHEREAS, Dolly Rebecca Parton, born in 1946 in a one-room cabin in rural Tennessee,
+3 would go on to inspire and comfort millions of people through her music, advocacy, and bright
+4 disposition; and
+5 WHEREAS, Parton, a talented singer and songwriter, composed lyrics that tell of the
+6 hard times she experienced during her impoverished upbringing, and exemplify how beautiful
+7 art can transfigure one's pain into joy; and
+8 WHEREAS, Parton has sold more than one hundred million records and received eleven
+9 Grammy awards, making her one of the most successful recording artists of all time; and
+10 WHEREAS, in addition to reaching people with her music, Parton dedicated substantial
+11 time, energy, and resources to improving educational outcomes for children and to fostering
+12 literacy programs; and
+13 WHEREAS, inspired by her father, who never learned to read or write, Dolly Parton
+14 established her Imagination Library, a literacy program that mails a book each month to
+15 participating children from birth to age five; and
+16 WHEREAS, Parton's Imagination Library has delivered books to more than 120 million
+17 children worldwide, as of 2026; and
+18 WHEREAS, in 2002, South Dakota was the first state outside of Parton's home state of
+19 Tennessee to launch a branch of the Imagination Library program, and Parton visited Sioux
+20 Falls to help promote it; and
+21 WHEREAS, Parton endeavored throughout her life to help others, from disaster aid in
+22 the wake of wildfires and hurricanes, to bald eagle conservation efforts and numerous other
+23 causes she believed in;
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.412.9 2 HC8001
+1 NOW, THEREFORE, BE IT COMMEMORATED, by the One Hundred Second Legislature
+2 of the State of South Dakota, that Dolly Parton's legacy will endure in South Dakotans who
+3 listen to her music, benefit from one of her many philanthropic efforts, or are inspired by her
+4 example to dedicate their time and energy to making the world a nicer place.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

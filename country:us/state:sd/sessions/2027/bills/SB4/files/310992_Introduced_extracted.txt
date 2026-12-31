@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.49.20 102nd Legislative Session 4
+2027 South Dakota Legislature
+Senate Bill 4
+Introduced by: The Chair of the Committee on Commerce and Energy at the request of the Public Utilities Commission
+of the State of South Dakota
+1 An Act to authorize a new fee for filing wildfire mitigation plans and amendments
+2 with the South Dakota Public Utilities Commission.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That a NEW SECTION be added to chapter 49-49:
+5 At the time a qualified utility submits to the commission a wildfire mitigation plan
+6 or any amendment to a plan pursuant to § 49-49-2, the qualified utility shall pay a
+7 nonrefundable filing fee in the amount of five hundred dollars.
+8 The commission shall forward any fee collected under this section to the state
+9 treasurer, for deposit in the South Dakota Public Utilities Commission gross receipts tax
+10 fund created in § 49-1A-2.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

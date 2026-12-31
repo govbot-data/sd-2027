@@ -1,0 +1,32 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.20.9 102nd Legislative Session 1
+2027 South Dakota Legislature
+Senate Bill 1
+Introduced by: Senator Rohl
+1 An Act to amend the timeline for filing a fictitious name statement.
+2 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+3 Section 1. That § 37-11-1 be AMENDED:
+4 37-11-1. Any person regularly engaging in or conducting a business in this state
+5 shall must file a fictitious name statement unless one of the following apply:
+6 (1) The name of the business plainly shows the true surname of each person interested
+7 in the business; or
+8 (2) The name of the business is on file with the secretary of state in a required business
+9 filing.
+10 The fictitious name statement shall must include the name, post office mailing
+11 address, and residence address of each person interested in the business and the address
+12 where the main office of the business is to be maintained. The fictitious name statement
+13 shall must be electronically filed with the secretary of state, or filed in paper form with
+14 any register of deeds in the state. The filing shall must be renewed every fifth tenth year
+15 thereafter. A fee of ten dollars shall must be paid with each new filing and renewal. The
+16 fee shall must be deposited into the financing statement and annual report filing fee fund.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

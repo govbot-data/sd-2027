@@ -1,0 +1,98 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.207.16 102nd Legislative Session 19
+2027 South Dakota Legislature
+Senate Bill 19
+Introduced by: The Chair of the Committee on Commerce and Energy at the request of the Department of Public
+Safety
+1 An Act to update language and increase fees for examination and certification of
+2 artifacts and equipment used in the testing and calibration of measuring or
+3 weighing devices.
+4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+5 Section 1. That § 37-21-9 be AMENDED:
+6 37-21-9. When not otherwise provided for by law, the secretary shall inspect, test,
+7 try, and or ascertain that all weights, measures, and weighing and measuring devices
+8 kept, offered, or exposed for sale, sold or, used, or employed by any person in proving or
+9 ascertaining the size, quantity, extent, area, or measurement of quantities, things,
+10 produce, or articles of distribution or consumption purchased or offered or submitted for
+11 sale, hire, or award are correct.
+12 Section 2. That § 37-21-18 be AMENDED:
+13 37-21-18. Any person whoIt is a Class 2 misdemeanor for any person to:
+14 (1) Offers or exposes for sale, sells, uses in Offer or expose for sale or for hire or
+15 reward, sell or sell for hire or award, use in the buying or selling of any commodity
+16 or thing, or for hire or award, or retains retain in possession a:
+17 (a) A false weight or measure or measuring or weighing device, or any; or
+18 (b) Any weight or measure or weighing or measuring device that has not been
+19 sealed by the department within two years;
+20 (2) Disposes Dispose of any condemned weight, measure, or weighing or measuring
+21 device contrary to law;
+22 (3) Removes Remove any tag placed by the department;
+23 (4) Sells, offers, or exposes for sale less than the Sell, offer, or expose for sale a lesser
+24 quantity than the person represents;
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.207.16 2 19
+1 (5) Takes or attempts Take or attempt to take more than the quantity the person
+2 represents, when as the buyer, the person furnished the weight, measure, or
+3 weighing or measuring device by means of which the amount which the amount of
+4 the commodity, thing, produce, or article of distribution or consumption is
+5 determined;
+6 (6) Keeps Keep for the purpose of sale, offers or exposes offer or expose for sale, or
+7 sells sell any commodity, thing, produce, or article of distribution or consumption
+8 in a manner contrary to law;
+9 (7) Violates Violate any provision of chapters 37-20 to 37-22 37-22A, inclusive, for
+10 which a specific penalty has not been provided; or
+11 (8) Sells, offers Sell, offer to sell, uses, or has use, or have in possession for the
+12 purpose of selling or using any device or instrument to be used, or calculated to
+13 falsify any weight or measure;
+14 is guilty of a Class 2 misdemeanor.
+15 Section 3. That § 37-21A-7 be AMENDED:
+16 37-21A-7. A registered service agent and a registered service agency shall submit,
+17 annually to the secretary, for examination and certification, any standards and testing
+18 equipment that are used, or are to be used, in the performance of the service and testing
+19 functions with respect to of weighing and measuring devices for which competence is the
+20 competency of the service agent and agency is certified and registered. No registered
+21 service agent or agency may use in servicing any commercial weighing or measuring
+22 device any standards or testing equipment that have has not been certified by the
+23 secretary. The department shall charge a ninety-six dollar per hour one-hundred-and-
+24 twenty-dollar-per-hour fee for the examination and certification.
+25 It is the intent of the Legislature that one-half of the inspection program funding
+26 may be derived from the general fund and the other half from the fees collected pursuant
+27 to this section and §§ 34-39-3, 37-21-9.1, 37-21A-3, and 37-22-10, through the General
+28 Appropriations Act general appropriation bill.
+29 Section 4. That § 37-22-9 be AMENDED:
+30 37-22-9. The department or any agent, employee, or scale inspector of the
+31 department may at any time, without notice, enter any place of business maintaining a
+32 scale subject to the provisions of this chapter and inspect or test and seal all weighing
+33 scales and measures used in conducting the business.
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.207.16 3 19
+1 Section 5. That § 37-22-10 be AMENDED:
+2 37-22-10. The department shall charge and collect a fee for each inspection or
+3 testing of scales. The fee shall must be paid upon demand of the department by the person
+4 owning or operating the scale inspected or tested. The schedule of fees is as follows:
+5 (1) 1,001 to 2,000 pounds capacity, inclusive, twenty-nine dollars;
+6 (2) 2,001 Greater than 2,000 to 5,000 pounds capacity, inclusive, forty-eight dollars;
+7 (3) 5,001 Greater than 5,000 to 40,000 pounds capacity, inclusive, eighty-two dollars;
+8 (4) Over Greater than 40,000 pounds capacity, one hundred three dollars;
+9 (5) All livestock scales, one hundred seventy-three dollars.
+10 If a special or emergency inspection is required or requested, a charge, not to
+11 exceed the actual cost of the inspection, including costs for personnel, equipment, and
+12 mileage, shall may be made and assessed against the requesting person or device owner.
+13 It is the intent of the Legislature that one-half of the inspection program funding
+14 may be derived from the general fund and the other half from the fees collected pursuant
+15 to this section and §§ 34-39-3, 37-21-9.1, 37-21A-3, and 37-21A-7, through the General
+16 Appropriations Act general appropriation bill.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.422.13 102nd Legislative Session 1011
+2027 South Dakota Legislature
+House Bill 1011
+Introduced by: The Chair of the Committee on Transportation at the request of the Department of Transportation
+1 An Act to revise the description of State Highway 115 in the state trunk highway
+2 system.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 31-4-191 be AMENDED:
+5 31-4-191. The state trunk highway system includes the following in Lincoln and
+6 Minnehaha counties:
+7 (1) From a point on U.S. Highway 18 west of Canton thence north via Sioux Falls to a
+8 point on 85th six hundred fifty feet south of the centerline of 271st Street in Sioux
+9 Falls; Lincoln County; and
+10 (2) From a point on 72nd Street North in Sioux Falls then north and west via Sioux
+11 Falls and Dell Rapids to a point on Interstate Highway 29 west of Dell Rapids.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

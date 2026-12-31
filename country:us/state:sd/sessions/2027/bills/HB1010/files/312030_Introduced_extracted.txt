@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.364.20 102nd Legislative Session 1010
+2027 South Dakota Legislature
+House Bill 1010
+Introduced by: Representative Weisgram
+1 An Act to increase the penalty that the South Dakota Real Estate Commission may
+2 impose on licensees for unprofessional conduct.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 36-21A-68 be AMENDED:
+5 36-21A-68. A license issued under this chapter may be revoked by the
+6 commission upon proof of unprofessional conduct on the part of the licensee. For the
+7 purposes of this chapter, the term unprofessional conduct does not impair the right of a
+8 licensee to set minimum fees chargeable for his services. Unprofessional conduct is not
+9 the basis for criminal prosecution unless otherwise declared unlawful. The commission
+10 may also impose a suspension, reprimand, or a monetary penalty not to exceed two
+11 thousand five hundred five thousand dollars, or a combination of revocation, suspension,
+12 reprimand or monetary penalty. Any moneys collected from the monetary penalty shall
+13 be deposited into the fund of the commission.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

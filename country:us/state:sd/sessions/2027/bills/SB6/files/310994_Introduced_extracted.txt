@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.92.13 102nd Legislative Session 6
+2027 South Dakota Legislature
+Senate Bill 6
+Introduced by: Senator Rohl
+1 An Act to authorize tribal tax collection agreements for alcoholic beverage excise
+2 taxes.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 10-12A-4 be AMENDED:
+5 10-12A-4. The department may enter into tax collection agreements with any
+6 Indian tribe under the provisions of this chapter and chapter 1-24. These agreements
+7 A tax agreement authorized under this section may provide for the collection of
+8 any of the following state taxes and any tribal taxes imposed by a tribe that are identical
+9 to the following state taxes:
+10 (1) The retail sales and service tax imposed by chapter 10-45, including the application
+11 thereof under chapters 10-64 and 10-65;
+12 (2) The use tax imposed by chapter 10-46, including the application thereof under
+13 chapters 10-64 and 10-65;
+14 (3) The contractors' excise tax imposed by chapter 10-46A;
+15 (4) The alternate contractors' excise tax imposed by chapter 10-46B;
+16 (5) The cigarette tax imposed by chapter 10-50;
+17 (6) The motor vehicle excise tax imposed by chapter 32-5B;
+18 (7) The fuel excise tax imposed by chapter 10-47B;
+19 (8) The wholesale tax on tobacco products imposed by chapter 10-50;
+20 (9) The amusement device tax imposed by chapter 10-58;
+21 (10) The gross receipts tax on visitor related businesses imposed by chapter 10-45D;
+22 and
+23 (11) The excise tax on farm machinery, attachment units, and irrigation equipment
+24 imposed by chapter 10-46E; and
+25 (12) The excise tax on alcoholic beverages imposed by chapter 35-5.
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.92.13 2 6
+1 The agreement may provide for the retention by the department of an agreed-
+2 upon percentage of the gross revenue as an administrative fee.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

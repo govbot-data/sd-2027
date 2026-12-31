@@ -1,0 +1,28 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.180.9 102nd Legislative Session 13
+2027 South Dakota Legislature
+Senate Bill 13
+Introduced by: The Chair of the Committee on Health and Human Services at the request of the Department of
+Human Services
+1 An Act to authorize an emergency medical technician to administer epinephrine and
+2 glucagon by the nasal route.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 36-4B-16.4 be AMENDED:
+5 36-4B-16.4. An emergency medical technician may, in addition to any services
+6 provided by an emergency medical responder, provide pre-hospital emergency care that
+7 includes interventions using basic equipment, typically found in an ambulance, and
+8 necessary to stabilize and safely transport patients.
+9 An emergency medical technician may administer epinephrine or glucagon by the
+10 nasal route pursuant to protocols approved by the Board of Medical and Osteopathic
+11 Examiners.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

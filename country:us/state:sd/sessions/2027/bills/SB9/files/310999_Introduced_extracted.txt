@@ -1,0 +1,22 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.221.9 102nd Legislative Session 9
+2027 South Dakota Legislature
+Senate Bill 9
+Introduced by: Senator Rohl
+1 An Act to reinstate the collection allowance credit for electronically filing returns
+2 and remitting sales taxes.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. Beginning July 1, 2027, the suspension of the collection allowance credit as
+5 provided for in 2025 Session Laws, chapter 51, § 1, is no longer effective and § 10-45-27.2
+6 is in full force and effect.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

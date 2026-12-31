@@ -1,0 +1,184 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.21.21 102nd Legislative Session 2
+2027 South Dakota Legislature
+Senate Bill 2
+Introduced by: Senator Rohl
+1 An Act to require the electronic submission of certain campaign finance disclosure
+2 statements.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 12-27-22 be AMENDED:
+5 12-27-22. The treasurer of a political committee listed below shall file the
+6 following campaign finance disclosure statements with the secretary of state:
+7 (1) For a candidate or candidate campaign committee for any statewide office:
+8 (a) A pre-primary statement;
+9 (b) A pre-general statement;
+10 (c) An annual year-end statement;
+11 (d) A supplemental report as provided in § 12-27-28, if applicable; and
+12 (e) If applicable, amendments to any information provided on a prior
+13 statement;
+14 (2) For a candidate or candidate campaign committee for a legislative or county office
+15 with a recognized political party:
+16 (a) A pre-primary statement;
+17 (b) A pre-general statement;
+18 (c) An annual year-end statement;
+19 (d) A supplemental report as provided in § 12-27-28, if applicable; and
+20 (e) If applicable, amendments to any information provided on a prior
+21 statement;
+22 (3) For a statewide political action committee:
+23 (a) A pre-primary statement;
+24 (b) A pre-general statement;
+25 (c) An annual year-end statement;
+26 (d) A supplemental report as provided in § 12-27-28, if applicable; and
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.21.21 2 2
+1 (e) If applicable, amendments to any information provided on a prior
+2 statement;
+3 (4) For a statewide political party:
+4 (a) A pre-primary statement;
+5 (b) A pre-general statement;
+6 (c) An annual year-end statement;
+7 (d) A supplemental report as provided in § 12-27-28, if applicable; and
+8 (e) If applicable, amendments to any information provided on a prior
+9 statement;
+10 (5) For a county political party and auxiliary organization:
+11 (a) A pre-primary statement;
+12 (b) A pre-general statement;
+13 (c) An annual year-end statement;
+14 (d) A supplemental report as provided in § 12-27-28, if applicable; and
+15 (e) If applicable, amendments to any information provided on a prior
+16 statement; and
+17 (6) For a statewide ballot question committee:
+18 (a) A pre-primary statement;
+19 (b) A pre-general statement;
+20 (c) An annual year-end statement;
+21 (d) A supplemental report as provided in § 12-27-28, if applicable; and
+22 (e) If applicable, amendments to any information provided on a prior
+23 statement.
+24 The treasurer of a political committee listed in this section may submit a
+25 termination statement at any time.
+26 If a political party loses the status of a qualified party, the party must file a
+27 termination statement by five p.m. central time on the last Friday in January following the
+28 calendar year in which the qualified party status was lost. If a statewide ballot question
+29 committee does not list any activity on the next required campaign finance statement
+30 submitted to the secretary of state, that committee has until the next reporting period to
+31 report activity. If that committee does not have any activity to report by the next reporting
+32 period, the committee must submit a termination statement by that reporting period
+33 deadline.
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.21.21 3 2
+1 The treasurer of a political committee shall sign and submit a campaign finance
+2 disclosure statement to the secretary of state, using the electronic form provided by the
+3 secretary of state, before five p.m. central time:
+4 (1) Fifteen days before a primary election;
+5 (2) Fifteen days before a general election; and
+6 (3) On the last Friday in January each year.
+7 The statements filed before the primary and general elections must detail the
+8 contributions received and the expenditures made by the political committee during the
+9 period of time commencing from the conclusion of the previous reporting period up
+10 through and including the day twenty days before the election. The statement filed in
+11 January must detail the contributions received and the expenditures made by the political
+12 committee during the period of time commencing from the conclusion of the previous
+13 reporting period up through and including December thirty-first.
+14 A violation of this section is a Class 2 misdemeanor. A subsequent offense within
+15 a calendar year is a Class 1 misdemeanor.
+16 Section 2. That § 12-27-25 be AMENDED:
+17 12-27-25. The last campaign finance report filed shall be a termination report.
+18 The termination report shall be filed by the treasurer within thirty days following
+19 disposition of all funds and property and the payment of all obligations. If a termination
+20 pursuant to § 12-27-29.2 occurs, this section does not apply.
+21 The treasurer shall file the termination statement with the secretary of state, using
+22 the electronic form provided by the secretary of state, before five p.m. central time on the
+23 thirtieth day after the date on which all moneys and property of the political committee
+24 are disposed and the committee has paid all of its obligations.
+25 If a political party loses the status of a political party, the party must file a
+26 termination statement by five p.m. central time on the last Friday in January following the
+27 calendar year in which the qualified party status was lost.
+28 If a statewide ballot question committee does not list any activity on the next
+29 required campaign finance disclosure statement submitted to the secretary of state, the
+30 committee has until the next reporting period, as provided in § 12-27-22, to report
+31 activity. If the committee does not have any activity to report by the next reporting period,
+32 the committee must submit a termination statement by that reporting period deadline.
+33 If the secretary of state terminates a committee pursuant to § 12-27-29.2, the
+34 treasurer of the committee is not required to submit a termination statement.
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.21.21 4 2
+1 A violation of this section is a Class 2 misdemeanor.
+2 Section 3. That § 12-27-27 be AMENDED:
+3 12-27-27. Any treasurer or other person filing a statement or report pursuant to
+4 this chapter, The treasurer of a political committee shall file an amended statement or
+5 report within seven days of discovering any omission, inaccuracy, or other change
+6 necessary to make the statement or report accurate. A person responsible for filing a
+7 statement or report pursuant to this chapter, who willfully fails to report a material change
+8 or correction, accurate. The treasurer shall file the amended statement with the secretary
+9 of state, using the electronic form provided by the secretary of state, before five p.m.
+10 central time on the seventh day.
+11 If a treasurer willfully fails to file an amended statement as required under this
+12 section, the treasurer is guilty of a Class 2 misdemeanor. A subsequent offense within a
+13 calendar year is a Class 1 misdemeanor. A person responsible for filing a statement or
+14 report pursuant to this chapter, who willfully fails to file an amendment pursuant to this
+15 section
+16 If a treasurer willfully fails to file an amended statement as required under this
+17 section, the treasurer is subject to the administrative penalty provided in § 12-27-29.1,
+18 beginning on the first day following the seventh day after the candidate, treasurer, or
+19 other person is notified of the omission, inaccuracy, or other change necessary to make
+20 the statement or report accurate.
+21 Section 4. That § 12-27-28 be AMENDED:
+22 12-27-28. If any political committee required to file a campaign finance disclosure
+23 report pursuant to this chapter If a political committee receives a contribution of at least
+24 five hundred dollars or more within the twenty days immediately prior to an election for
+25 which a campaign finance disclosure report may must be filed, a supplemental report shall
+26 be filed. The report shall state the the treasurer of the political committee must file a
+27 supplemental statement with the secretary of state, using the electronic form provided by
+28 the secretary of state, within forty-eight hours of receiving the contribution. The statement
+29 must provide:
+30 (1) The name and mailing address of the contributor and the;
+31 (2) The amount and date of the contribution, and information contained in any report
+32 provided under § 12-27-19, if applicable. The report shall be filed by the treasurer
+33 within forty-eight hours of the receipt of the contribution; and
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.21.21 5 2
+1 (3) If applicable, any information required to be provided in a statement submitted
+2 pursuant to § 12-27-19.
+3 A violation of this section is a Class 2 misdemeanor. A subsequent offense within
+4 a calendar year is a Class 1 misdemeanor.
+5 Section 5. That § 12-27-21.1 be REPEALED.
+6 Each statement referred to § 12-27-22 shall be signed and submitted by the
+7 treasurer of the political committee. The statement shall be received by the secretary of
+8 state and submitted by 5:00 p.m. central time on the following dates:
+9 (1) Pre-primary report: fifteen days prior to the primary election, for the reporting
+10 period commencing with the last report submitted up through and including twenty
+11 days prior to the election date;
+12 (2) Pre-general report: fifteen days prior to the general election, for the reporting
+13 period commencing with the last report submitted up through and including twenty
+14 days prior to the election date;
+15 (3) Amendments: submitted pursuant to § 12-27-27;
+16 (4) Supplemental report: submitted pursuant to § 12-27-28;
+17 (5) Year-end report: by the last Friday in January each year, for the reporting period
+18 commencing with the last report submitted up through and including December
+19 thirty-first of each year; and
+20 (6) Termination report: at any time as stated in § 12-27-25. Pre-primary, pre-general,
+21 amendments, supplemental, year-end, and termination reports shall cover the
+22 contributions and expenditures since the last report submitted. All required filings
+23 under this chapter shall be submitted using the forms as provided by the secretary
+24 of state.
+25 A violation of this section is a Class 2 misdemeanor. A subsequent offense within
+26 a calendar year is a Class 1 misdemeanor.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

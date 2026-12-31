@@ -1,0 +1,75 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.23.17 102nd Legislative Session 3
+2027 South Dakota Legislature
+Senate Bill 3
+Introduced by: Senator Rohl
+1 An Act to provide an exemption from the employer's investment in South Dakota's
+2 future fee for small businesses.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 61-5-29 be AMENDED:
+5 61-5-29. Employers required by this title to pay contributions, except employers
+6 that pursuant to chapter 61-5A, that reimburse the unemployment compensation trust
+7 fund for benefits paid in lieu of contributions, or except as provided in section 2 of this
+8 Act, shall also pay an employer's investment in South Dakota's future fee, hereinafter
+9 referred to as the investment fee, on wages as defined by this title.
+10 The fee rate for employers If an employer is not eligible for experience rating, as
+11 provided for in § 61-5-24, must be seventy-hundredths percent through calendar year
+12 2006 and the employer's fee rate is fifty-five hundredths percent on and after January 1,
+13 2007.
+14 If an employer is eligible for experience rating, as provided for in § 61-5-24, the
+15 employer's reserve ratio must be is determined pursuant to § 61-5-25.3 through calendar
+16 year 2017, pursuant to § 61-5-25.4 for calendar years 2018 and 2019, pursuant to § 61-
+17 5-25.5 for calendar year 2020 through calendar year 2023, pursuant to § 61-5-25.6 for
+18 calendar year 2024 through calendar year 2025, and pursuant to § 61-5-25.7 for calendar
+19 year 2026 and each year thereafter, and the employer's investment fee rate must be the
+20 rate appearing in column " "Column A" on the same line the employer's reserve ratio
+21 appears in column " "Column B" of the following rate schedule:
+22 Column "A"Column A Column "B"Column B
+23 Investment Fee Rate Reserve Ratio
+24 0.53% Less than 1.00%
+25 0.50% 1.00% and Less than 1.20%
+26 0.40% 1.20% and Less than 1.30%
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.23.17 2 3
+1 0.30% 1.30% and Less than 1.40%
+2 0.20% 1.40% and Less than 1.50%
+3 0.10% 1.50% and Less than 1.60%
+4 0.00% 1.60% and Over
+5 The terms and conditions of this title that apply to the payment and collection of
+6 contributions also apply to the payment and collection of the investment fee. The
+7 department shall deposit the proceeds from the investment fee in the clearing account of
+8 the unemployment compensation fund for clearance only. The proceeds may not become
+9 part of the fund. After clearance, the department must deposit the money derived from
+10 the investment fee payments proceeds, less refunds made pursuant to the provisions of
+11 this title, in the employer's investment in South Dakota's future fund, as provided for in
+12 § 61-5-29.1. No investment fee payment may be credited to the employer's experience-
+13 rating account, nor may the. No investment fee payment may be deducted in whole or in
+14 part by any employer from the wages of individuals in its employ.
+15 The investment fee rate may not be increased over the applicable 1987 investment
+16 fee rate for any employer with a positive balance in the employer's experience-rating
+17 account on the computation date, as established in rules promulgated by the secretary of
+18 labor and regulation the department, in accordance with chapter 1-26, for the current
+19 year and the year preceding the current year.
+20 The investment rates provided in this section apply to and are retroactive to taxable
+21 wages paid on and after January 1, 1993.
+22 Section 2. That a NEW SECTION be added to chapter 61-5:
+23 An employer having no more than nine individuals under its employment is not
+24 subject to the provisions of § 61-5-29.
+25 Employers that are treated as a single employer or which are under common
+26 control as set forth in 26 U.S.C § 414(c) (December 29, 2022), and employers under the
+27 same controlled group of corporations as defined in 26 U.S.C. § 1563 (October 23, 2004),
+28 are treated as a single employer for purposes of this section.
+29 Section 3. This Act expires on July 1, 2032.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.421.15 102nd Legislative Session 21
+2027 South Dakota Legislature
+Senate Bill 21
+Introduced by: The Chair of the Senate Committee on Appropriations at the request of the Department of
+Transportation
+1 An Act to make an appropriation for increasing diesel fuel storage capacity and to
+2 declare an emergency.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. There is appropriated $3,000,000 from the general fund, to the Department of
+5 Transportation, for the purpose of increasing diesel fuel storage capacity in the state.
+6 Section 2. The secretary of the Department of Transportation shall approve vouchers and
+7 the state auditor shall draw warrants to pay expenditures authorized in this Act.
+8 Section 3. Any amounts appropriated in this Act not lawfully expended or obligated shall
+9 revert in accordance with the procedures prescribed in chapter 4-8.
+10 Section 4. Whereas, this Act is necessary for the support of the state government and its
+11 existing public institutions, an emergency is hereby declared to exist, and this Act shall be in
+12 full force and effect from and after its passage and approval.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

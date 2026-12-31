@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.424.13 102nd Legislative Session 22
+2027 South Dakota Legislature
+Senate Bill 22
+Introduced by: The Chair of the Committee on Agriculture and Natural Resources at the request of the Department
+of Agriculture and Natural Resources
+1 An Act to establish a civil cause of action to recover certain civil penalties and
+2 damages to the environment.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That a NEW SECTION be added to chapter 34A-10:
+5 Any civil penalties, or damages to compensate for harm to the environment of the
+6 state, or both, that may be imposed under the provisions of chapter 34-44 and titles 34A,
+7 45, or 46, may be recoverable by a civil action filed by this state in circuit court.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

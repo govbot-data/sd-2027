@@ -1,0 +1,31 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.157.9 102nd Legislative Session 1002
+2027 South Dakota Legislature
+House Bill 1002
+Introduced by: The Chair of the Committee on Agriculture and Natural Resources at the request of the Department
+of Game, Fish and Parks
+1 An Act to prohibit the use of a gaff hook or other penetrating device while landing
+2 a paddlefish that has been snagged.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 41-12-12 be AMENDED:
+5 41-12-12. No spear, spear gun, bow and arrow, crossbow, snaghook, setline,
+6 hoop net, trap, artificial light, or other device except other than a hook and line may be
+7 used for fishing, except as expressly provided by permitted under rules promulgated by
+8 the Game, Fish and Parks Commission pursuant to chapter 1-26. However, landing nets,
+9 gaffs, and similar devices
+10 A landing net, gaff hook, or similar device may be used as an aid in landing a fish
+11 which are that is in the process of being caught by a legal methods. Use of a device
+12 prohibited by method, except that a gaff hook or similar penetrating device may not be
+13 used to land a paddlefish that has been snagged.
+14 A violation of this section is a Class 2 misdemeanor.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.298.29 102nd Legislative Session 1009
+2027 South Dakota Legislature
+House Bill 1009
+Introduced by: Representative Luschas
+1 An Act to modify the requirements for the appointment of precinct election board
+2 members.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 12-15-1 be AMENDED:
+5 12-15-1. The county auditor shall, not less than twenty fourteen days before any
+6 election, appoint a precinct superintendent and two precinct deputies who shall constitute
+7 the precinct election board, and a precinct superintendent and two precinct deputies of
+8 the counting board if the board is appointed pursuant to § 12-15-14 or 12-15-14.1, for
+9 each of the voting precincts or vote centers of the county. Additional precinct deputies
+10 may be appointed in increments of two.
+11 The county auditor shall make the appointments from lists of names submitted by
+12 the county central committee of each party. If the county auditor fails to receive the list
+13 at least forty-five days prior to an election, the county auditor shall make the
+14 appointments.
+15 Section 2. That § 12-15-2 be AMENDED:
+16 12-15-2. A precinct superintendent or precinct deputy appointed under § 12-15-
+17 1 shall be a registered voter and a resident of the precinct for which the person is
+18 appointed.
+19 If the person in charge of the election is unable to appoint a sufficient number of
+20 members of the precinct election board who meet the requirements under § 12-15-3 by
+21 the time prescribed in § 12-15-1, a vacancy may be filled by appointing any registered
+22 voter of the county in which the precinct is located. If the person in charge of the election
+23 is unable to make an appointment within the county, a vacancy may be filled by appointing
+24 any registered voter of the state. Any out-of-county member of the precinct election board
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.298.29 2 1009
+1 must obtain a written letter or email of approval from the auditor of the county in which
+2 the member is a registered voter.
+Underscores indicate new language.
+Overstrikes indicate deleted language.
