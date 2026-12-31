@@ -91,9 +91,9 @@
     "division_id": "ocd-division/country:us/state:sd"
   },
   "_processing": {
-    "text_extraction_latest_update": "2026-12-31T12:47:09.101322Z",
+    "text_extraction_latest_update": "2026-12-31T13:26:51.483183Z",
     "text_extraction_from_logs_update": "",
-    "text_extraction_from_content_update": "",
+    "text_extraction_from_content_update": "2026-12-31T13:25:41Z",
     "content_latest_update": "2026-12-31T13:25:41Z"
   }
 }
