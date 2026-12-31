@@ -84,6 +84,14 @@
       "organization_id": null
     },
     {
+      "name": "Marquardt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Marquardt\"}",
+      "organization_id": null
+    },
+    {
       "name": "Meirose",
       "classification": "cosponsor",
       "entity_type": "person",

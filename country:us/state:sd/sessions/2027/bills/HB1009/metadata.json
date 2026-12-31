@@ -6,7 +6,9 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Elections"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -22,6 +24,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Luschas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ismay",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ismay\"}",
       "organization_id": null
     }
   ],
@@ -65,6 +75,7 @@
   "_processing": {
     "text_extraction_latest_update": "2026-12-31T12:47:53.030961Z",
     "text_extraction_from_logs_update": "",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2026-12-31T13:25:41Z"
   }
 }

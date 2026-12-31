@@ -6,7 +6,10 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Executive Request",
+    "Highways and Bridges"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -65,6 +68,7 @@
   "_processing": {
     "text_extraction_latest_update": "2026-12-31T12:49:15.652445Z",
     "text_extraction_from_logs_update": "",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2026-12-31T13:25:41Z"
   }
 }
