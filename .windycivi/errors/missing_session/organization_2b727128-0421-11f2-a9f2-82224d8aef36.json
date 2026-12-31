@@ -1,0 +1,14 @@
+{
+  "name": "Senate",
+  "classification": "upper",
+  "parent_id": "2b725d3c-0421-11f2-a9f2-82224d8aef36",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:sd/government",
+    "name": "South Dakota",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:sd"
+  }
+}
