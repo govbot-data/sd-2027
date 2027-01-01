@@ -68,5 +68,9 @@
     "classification": "state",
     "division_id": "ocd-division/country:us/state:sd"
   },
-  "_processing": {}
+  "_processing": {
+    "text_extraction_latest_update": "2027-01-01T13:56:02.601748Z",
+    "text_extraction_from_logs_update": "",
+    "text_extraction_from_content_update": ""
+  }
 }
