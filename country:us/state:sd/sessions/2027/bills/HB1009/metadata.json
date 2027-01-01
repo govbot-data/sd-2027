@@ -33,6 +33,14 @@
       "primary": false,
       "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ismay\"}",
       "organization_id": null
+    },
+    {
+      "name": "Kathol",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Kathol\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

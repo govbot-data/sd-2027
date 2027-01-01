@@ -29,6 +29,14 @@
       "organization_id": null
     },
     {
+      "name": "Arne",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Arne\"}",
+      "organization_id": null
+    },
+    {
       "name": "Emery",
       "classification": "cosponsor",
       "entity_type": "person",
