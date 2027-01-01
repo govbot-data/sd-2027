@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.161.17 102nd Legislative Session 1012
+2027 South Dakota Legislature
+House Bill 1012
+Introduced by: The Chair of the Committee on Agriculture and Natural Resources at the request of the Department
+of Agriculture and Natural Resources
+1 An Act to modify the certification requirements of certain permit applications.
+2 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+3 Section 1. That § 1-41-20 be AMENDED:
+4 1-41-20. The secretary of the Department of Agriculture and Natural Resources
+5 may reject an application for any permit filed pursuant to Title title 34A or 45, including
+6 any application by any concentrated swine animal feeding operation for authorization to
+7 operate under a general permit, upon making a specific finding that:
+8 (1) The applicant is unsuited or unqualified to perform the obligations of a permit
+9 holder based upon a finding that the applicant, any officer, director, partner, or
+10 resident general manager of the facility for which application has been made:
+11 (a) Has intentionally misrepresented a material fact in applying for a permit;
+12 (b) Has been convicted of a felony or other crime involving moral turpitude;
+13 (c) Has habitually and intentionally violated environmental laws of any state or
+14 the United States which have and caused significant and material
+15 environmental damage;
+16 (d) Has had any permit revoked under the environmental laws of any state or
+17 the United States; or
+18 (e) Has otherwise demonstrated, through clear and convincing evidence of
+19 previous actions that the applicant lacks the, the lack of necessary good
+20 character and competency to reliably carry out the obligations imposed by
+21 law upon the permit holder; or
+22 (2) The application substantially duplicates an application by the same applicant that:
+23 (a) Was denied within the past five years which denial has; and
+24 (b) Has not been reversed by a court of competent jurisdiction.
+25 Nothing in this subdivision (2) may be construed to prohibit an applicant from
+26 submitting a new application for a permit previously denied by the secretary, if the new
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.161.17 2 1012
+1 application represents a good faith attempt by the applicant to correct the deficiencies
+2 that served as the basis for the denial in the original application.
+3 All applicationsEach application filed pursuant to Titles titles 34A and 45 shall must
+4 include a certification, sworn to under oath affirming under penalty of perjury and signed
+5 by the applicant, that he the applicant is not disqualified by reason of this section from
+6 obtaining a permit. In the absence of evidence to the contrary, that the certification shall
+7 constitute constitutes a prima facie showing of the suitability and qualification of the
+8 applicant.
+9 If at any point in the application review, recommendation, or hearing process, the
+10 secretary finds the applicant has intentionally made any material misrepresentation of fact
+11 in regard to this certification, consideration of the application may be suspended and the
+12 application may be rejected as provided for under this section.
+13 Applications rejected pursuant to this section constituteThe rejection of an
+14 application constitutes final agency action upon that application and may be appealed.
+15 The applicant may appeal the rejection to circuit court, as provided for under chapter 1-
+16 26.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

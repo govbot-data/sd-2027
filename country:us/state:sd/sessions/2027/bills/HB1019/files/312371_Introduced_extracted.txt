@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.425.13 102nd Legislative Session 1019
+2027 South Dakota Legislature
+House Bill 1019
+Introduced by: The Chair of the Committee on Agriculture and Natural Resources at the request of the Department
+of Agriculture and Natural Resources
+1 An Act to extend the maximum term for certain water pollution control permits from
+2 five to ten years.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 34A-2-36 be AMENDED:
+5 34A-2-36. No person may discharge any waste, pollutant, or combination of
+6 pollutants, into surface waters from a point source without a permit consistent with rules
+7 promulgated by the board pursuant to chapter 1-26 and this chapter. A violation of this
+8 section is subject to § 34A-2-75.
+9 The secretary may, after notice and opportunity for public hearing, issue a permit
+10 for the discharge of any waste, pollutant, or combination of pollutants into surface waters,
+11 for a period not to exceed five ten years, or for a period not to exceed ten years for a
+12 concentrated animal operation that is not required to have a permit under 40 C.F.R.
+13 § 122.23(d)(1), as of (January 1, 2021 2027), upon condition that such the discharge
+14 meets or will meet all applicable state and federal water quality standards and effluent
+15 standards and all other requirements of this chapter. A violation of a condition of a permit
+16 issued pursuant to this section is subject to § 34A-2-75.
+17 Section 2. That § 34A-2-112 be AMENDED:
+18 34A-2-112. After public notice in at least three newspapers of general circulation
+19 in this state and notice to all municipalities, counties, and tribal governments and
+20 opportunity for public hearing, the secretary may issue a general permit for a category of
+21 water pollution control. A general permit issued by the secretary may be subject to such
+22 the terms and conditions for installation, establishment, modification, operation, or
+23 abandonment of a category of water pollution control as the secretary finds reasonably
+24 necessary to adequately protect the public health, safety, welfare, and the environment
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.425.13 2 1019
+1 of this state. Water pollution control activities conducted in conformity with a general
+2 permit do not require a permit issued under § 34A-2-36.
+3 A general permit shall remain remains in effect for a period of five ten years, or for
+4 a period of ten years for a concentrated animal feeding operation that is not required to
+5 have a permit under 40 C.F.R. § 122.23(d)(1), as of (January 1, 2021 2027), from the
+6 date of issuance or until suspended, revoked, or modified by the secretary. A general
+7 permit may be modified after public notice and opportunity for public hearing. A general
+8 permit may be suspended or revoked after publication of notice and order of suspension
+9 and revocation in at least three newspapers of general circulation in this state. If an
+10 affected facility or interested party wishes to contest the order, a request for hearing shall
+11 must be filed with the department within twenty days. A hearing on the matter shall must
+12 be held as soon thereafter as practicable. Notice of hearing shall must be published in at
+13 least three newspapers of general circulation in this state. Any facility operating under a
+14 general permit pursuant to this section, upon the filing of a complaint to the secretary,
+15 and upon action by the secretary in accordance with the contested case provisions of
+16 chapter 1-26, may be removed from the jurisdiction of the general permit and required to
+17 obtain an individual permit. Any violation of a condition of a general permit issued
+18 pursuant to this section is subject to § 34A-2-75.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

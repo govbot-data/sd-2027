@@ -1,0 +1,37 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.409.10 102nd Legislative Session 27
+2027 South Dakota Legislature
+Senate Bill 27
+Introduced by: The Chair of the Committee on Retirement Laws at the request of the South Dakota Retirement
+System
+1 An Act to revise provisions regarding designated Roth contributions and catch-up
+2 deferrals under the deferred compensation plan for public employees.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 3-13-57.2 be AMENDED:
+5 3-13-57.2. A If a participant's participating employer offers designated Roth
+6 contributions, the participant may designate that all or a portion part of the participant's
+7 deferred compensation be treated as a designated Roth contribution. A participant may
+8 defer both designated Roth contributions and pre-tax contributions in the same year. The
+9 total deferrals may not exceed the annual deferral limit, as provided for in § 457(e)(15)(A)
+10 of the Internal Revenue Code maximum deferral provided for in § 3-13-56.5, except as
+11 provided for in §§ 3-13-65 and 3-13-66.
+12 Section 2. That a NEW SECTION be added to chapter 3-13:
+13 If a participant’s wages, as defined in § 3121(a) of the Internal Revenue Code,
+14 from the participant’s participating employer for the preceding calendar year exceed the
+15 amount provided for in § 414(v)(7)(A) of the Internal Revenue Code, as indexed pursuant
+16 to § 414(v)(7)(E) of the Internal Revenue Code, any additional elective deferral made by
+17 the participant pursuant to § 3-13-66 is deemed to be a designated Roth contribution.
+18 If a participant’s participating employer does not offer designated Roth
+19 contributions, a participant subject to this section may not make an additional elective
+20 deferral pursuant to § 3-13-66.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

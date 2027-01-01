@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.211.15 102nd Legislative Session 1016
+2027 South Dakota Legislature
+House Bill 1016
+Introduced by: The Chair of the Committee on Transportation at the request of the Department of Public Safety
+1 An Act to clarify rulemaking authority for the inspection of school buses.
+2 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+3 Section 1. That § 13-29-6 be AMENDED:
+4 13-29-6. Each school bus used for the transportation of school children which that
+5 is owned by a school district, a nonpublic school, or an alternative education program, or
+6 that is privately owned and operated under a contract with a school board or, a nonpublic
+7 school, or an alternative instruction program shall, must be inspected before the beginning
+8 of each school year by an inspector approved by the Division of Highway Patrol pursuant
+9 to § 13-29-6.1 to certify that the vehicle complies with state law, and rules of the South
+10 Dakota Board of Education Standards, the Department of Public Safety, and the Division
+11 of Highway Patrol. However, if. The inspector shall certify whether the bus complies with
+12 state law.
+13 If a school bus is purchased from a licensed motor vehicle dealer during the school
+14 year, the dealer may inspect and certify that the vehicle bus complies with such law and
+15 rules state law. The owner of any bus certified by a dealer shall have the bus inspected
+16 by an approved inspector before the beginning of the next school year.
+17 The owner of the bus shall display in the bus above the windshield a certificate,
+18 issued by the Division of Highway Patrol or by the dealer, in a form prescribed by the
+19 Division of Highway Patrol, certifying that the school bus has successfully passed
+20 inspection issued by the Division of Highway Patrol or the dealer in a form prescribed by
+21 the Division of Highway Patrol in the vehicle above the windshield. Any school board,
+22 contractor, or person operating a school bus that has not been certified commits a petty
+23 offense.
+24 This section does not apply to federally regulated charter bus service operations.
+25 Section 2. That a NEW SECTION be added to chapter 13-29:
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.211.15 2 1016
+1 The Department of Public Safety, in consultation with the Department of Education,
+2 shall promulgate rules, in accordance with chapter 1-26, to establish school bus standards
+3 and school bus procedures. The standards must address applicability, chassis and body
+4 specifications, floor insulation, heating and air conditioning systems, sound and thermal
+5 insulation, windows and windshield, and emergency exits. The procedures must address
+6 student management, emergency procedures, maintenance records and daily inspections,
+7 operations, activity bus operations, and towing.
+8 The standards must be guided by the most recent edition of the National School
+9 Transportation Specification and Procedures, developed by the National Congress on
+10 School Transportation.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

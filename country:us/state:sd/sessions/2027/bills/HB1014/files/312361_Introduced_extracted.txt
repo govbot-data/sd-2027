@@ -1,0 +1,26 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.164.13 102nd Legislative Session 1014
+2027 South Dakota Legislature
+House Bill 1014
+Introduced by: The Chair of the Committee on Agriculture and Natural Resources at the request of the Department
+of Agriculture and Natural Resources
+1 An Act to repeal a portion of the inspection fee on commercial fertilizer.
+2 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+3 Section 1. That § 38-19-10.1 be REPEALED.
+4 In addition to the fee imposed by § 38-19-10, each licensed distributor of
+5 commercial fertilizer shall pay to the secretary of agriculture and natural resources for all
+6 commercial fertilizer distributed in this state an inspection fee of twenty-five cents per ton
+7 in accordance with the provisions of § 38-19-12. Notwithstanding the provisions of § 38-
+8 19-14, the fee imposed by this section shall be deposited in the precision agriculture fund
+9 created pursuant to § 13-49-38.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.223.9 102nd Legislative Session 1017
+2027 South Dakota Legislature
+House Bill 1017
+Introduced by: The Chair of the Committee on Transportation at the request of the Department of Public Safety
+1 An Act to update commercial driver licensing requirements.
+2 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+3 Section 1. That a NEW SECTION be added to chapter 32-12A:
+4 The department may not issue a commercial driver license or commercial learner's
+5 permit to an applicant if the applicant has an unresolved violation in the Drug and Alcohol
+6 Clearinghouse.
+7 Section 2. That § 32-12A-32 be AMENDED:
+8 32-12A-32. The secretary of public safety may suspend, revoke, disqualify, or
+9 cancel the commercial learner's permit, commercial driver license, or commercial driving
+10 privilege of a person, after opportunity for hearing pursuant to chapter 1-26, if hearing is
+11 demanded, upon a showing by its records or other of sufficient evidence that the licensee:
+12 (1) Has been convicted of an offense for which mandatory suspension, revocation, or
+13 disqualification of a license is required;
+14 (2) Appears by the records of the department to be an a habitually reckless or
+15 negligent operator of a motor vehicle or to have repeatedly violated any of the
+16 state traffic laws, municipal ordinances that are in strict conformity with state law
+17 and adopted by a local authority other than regulations governing parking, traffic
+18 laws of another state, or any of the county speed limits set pursuant to law. The
+19 secretary of public safety shall implement the method of weighing traffic
+20 convictions provided in § 32-12-49.1;
+21 (3) Is physically or mentally incompetent to drive a motor vehicle;
+22 (4) Has violated § 32-12-17.3, 32-12-17.4, 32-12-17.5, 32-12-17.6, 32-12-67, 32-
+23 12-69, 32-12-70, or 32-12-71;
+24 (5) Has committed an offense in another state, which that, if committed in this state,
+25 would be grounds for suspension, revocation, or disqualification;
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.223.9 2 1017
+1 (6) Has failed to pay a fine or comply with the terms of a citation issued in the state;
+2 (7) Has failed to pay a fine or comply with the terms of a citation issued by a state
+3 covered by the nonresident violators compact Nonresident Violator Compact; or
+4 (8) Has made a false statement or representation, or fails failed to disclose a material
+5 fact, in order to obtain a driver license.
+6 In determining whether a commercial learner's permit, commercial driver license,
+7 or commercial driving privilege should be suspended or revoked under this section, the
+8 director may not consider any offense conviction that is more than four years old.
+9 Section 3. That § 32-12A-58 be AMENDED:
+10 32-12A-58. The state hereby adopts Title 49 of the Code of Federal Regulations,
+11 chapter 3, subpart B, parts 383 and 384, inclusive, as of January 1, 2015 adopts and
+12 incorporates by reference 49 C.F.R. parts 383 and 384 (January 1, 2027).
+Underscores indicate new language.
+Overstrikes indicate deleted language.

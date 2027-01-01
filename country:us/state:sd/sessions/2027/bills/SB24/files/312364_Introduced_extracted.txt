@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.212.9 102nd Legislative Session 24
+2027 South Dakota Legislature
+Senate Bill 24
+Introduced by: The Chair of the Committee on Judiciary at the request of the Department of Public Safety
+1 An Act to revise the appeal timeframe to the Crime Victim's Compensation
+2 Commission.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. That § 23A-28B-32 be AMENDED:
+5 23A-28B-32. If a claimant disagrees with an order entered by the department,
+6 the claimant, within fifteen days from thirty days of the date of service of the order, may
+7 request a review of the claim by the commission. A request for review shall must be in
+8 writing in a form prescribed by the commission department.
+9 Upon receipt of a request for review, the commission shall treat the department
+10 order as a recommendation by the department and shall hold a hearing to decide the
+11 claim. The hearing shall be held upon department shall provide at least thirty days days'
+12 notice of the hearing to the claimant and any other interested persons.
+13 The commission shall consider the order of the department and any objections to
+14 the order by the claimant. In addition, the The commission may subpoena persons or
+15 documents, administer oaths or affirmations, and receive any additional relevant evidence
+16 which the commission deems necessary to decide the compensability of the claim.
+17 Based upon evidence presented at the hearing, the commission may adopt, modify,
+18 or reject the order of the department. A record of all proceedings at the hearing shall must
+19 be kept.
+20 Any A hearing held pursuant to this section may not be deemed is not a contested
+21 case hearing and the provisions of §§ 1-26-16 to 1-26-37, inclusive, governing contested
+22 cases and appeals therefrom do not apply. However, the commission shall adopt
+23 procedural rules pursuant to chapter 1-26 governing hearings held pursuant to this
+24 section.
+25 If no request for review is received within fifteen thirty days, the department order
+26 shall become final with no further action by the commission and compensation shall be
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.212.9 2 24
+1 paid in accordance therewith is final and compensation must be paid in accordance with
+2 the order.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

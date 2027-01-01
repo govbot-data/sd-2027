@@ -1,0 +1,105 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.208.10 102nd Legislative Session 1015
+2027 South Dakota Legislature
+House Bill 1015
+Introduced by: The Chair of the Committee on Commerce and Energy at the request of the Department of Public
+Safety
+1 An Act to revise and repeal provisions to transfer certain regulatory authority from
+2 the Department of Public Safety to the Department of Agriculture and Natural
+3 Resources.
+4 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+5 Section 1. That § 39-1-5 be AMENDED:
+6 39-1-5. The secretary of agriculture and natural resources or the secretary of
+7 public safety, when performing the functions described in § 39-1-1.1 39-1-1, may, when
+8 in his the secretary's judgment such action will promote honesty and fair dealing in the
+9 interest of consumers, adopt rules establishing for any food, under its common or usual
+10 name so far as practicable, a reasonable standard of identity and purity. If a standard for
+11 a food has been established by the administrator of the Federal Food, Drug, and Cosmetic
+12 Act of 1938, the secretary of agriculture and natural resources or the secretary of public
+13 safety shall must adopt that standard for this state. The standards shall become effective
+14 in conformity with chapter 1-26. An article of food which does not conform to such
+15 standards is adulterated or misbranded as the case may be.
+16 Section 2. That § 39-1-10 be AMENDED:
+17 39-1-10. The secretary of agriculture and natural resources, the secretary of
+18 public safety, and their and the secretary's assistants, for the purpose of obtaining
+19 information regarding suspected violations of the law and in order to enforce the provisions
+20 of this title, shall have access to all buildings and premises where any product governed
+21 by this title is or may be manufactured, stored, held, prepared, served, sold, or delivered,
+22 and to all cars, carriages, wagons, trucks, or other vehicles used in the transportation or
+23 delivery of any such product. They The secretary and the secretary's assistants shall also
+24 have authority to inspect any barrel, case, package, bottle, box, can, carton, or other
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.208.10 2 1015
+1 container and to open the same and take samples therefrom for analysis, upon payment
+2 of the market price thereof, and have the same analyzed to ascertain whether or not the
+3 contents of such container comply with the requirements of this title.
+4 Section 3. That § 39-1-11 be AMENDED:
+5 39-1-11. All proprietors, clerks, bookkeepers, or other persons in any way dealing
+6 in any product governed by this title, and all express agents and all employees of railroads
+7 or other common carriers, shall render to the secretary of agriculture and natural
+8 resources, the secretary of public safety, and their and the secretary's authorized
+9 assistants all aid within their power in discovering any such products which may be
+10 suspected of being in violation of this title, and all records appertaining thereto. Any
+11 refusal or neglect on the part of such proprietors, clerks, bookkeepers, or other persons
+12 in any way dealing in any such product, or any express agent or employee of a railroad or
+13 other common carrier, to render such friendly aid shall be a violation of this title and shall
+14 be punishable as provided in § 39-1-8.
+15 Section 4. That § 39-1-12 be AMENDED:
+16 39-1-12. Any person who in any manner hinders, obstructs, or interferes with the
+17 secretary of agriculture and natural resources, the secretary of public safety, or any one
+18 of their the secretary's deputies, inspectors, or employees, in the performance of any duty
+19 under the provisions of this title, is guilty of a Class 2 misdemeanor.
+20 Section 5. That § 39-1-13 be AMENDED:
+21 39-1-13. The secretary of agriculture and natural resources, the secretary of
+22 public safety, or their or the secretary's agents or assistants, by written or oral notice,
+23 may require any police officer to inspect any place or product subject to the supervision
+24 of such secretary of agriculture and natural resources or secretary of public safety the
+25 secretary under the provisions of this title, to determine whether its provisions are being
+26 complied with and to report the result of such inspection in accordance with the rules of
+27 the Department of Agriculture and Natural Resources or of the division. All actual and
+28 necessary expenses, if any, incurred in connection with such inspection shall be paid by
+29 the civil township, county, or municipality in which it is made.
+30 Section 6. That § 39-1-15 be AMENDED:
+Underscores indicate new language.
+Overstrikes indicate deleted language.
+
+27.208.10 3 1015
+1 39-1-15. The secretary of agriculture and natural resources, the secretary of
+2 public safety, and their and the secretary's agents and inspectors, with or without the
+3 assistance of the officers specified in § 39-1-13, have power and authority to seize or
+4 quarantine by tagging or otherwise suitably marking any food or drug which is, or which
+5 is suspected of being, contraband material as defined in § 39-1-14; and for this purpose
+6 they and their the secretary and the secretary's agents and inspectors shall be vested with
+7 police powers. Such tag or marking shall be notice to all persons not to remove or
+8 otherwise molest marked or tagged material until given permission by the secretary of
+9 agriculture and natural resources, the secretary of public safety, or a court. Any person
+10 who removes or otherwise molests any article of food or drug tagged or marked as
+11 provided by this section without the permission or consent of the secretary of agriculture
+12 and natural resources, the secretary of public safety, or a court, commits a petty offense.
+13 Section 7. That § 39-13-13 be AMENDED:
+14 39-13-13. The secretary of revenue, with respect to alcoholic beverages, and the
+15 Division of Commercial Inspection and Licensing, with respect to nonalcoholic beverages,
+16 concentrates, and flavors, are charged with administration and enforcement of this
+17 chapter. The secretary of agriculture and natural resources and the secretary of public
+18 safety and their and the secretary's deputies, assistants, agents, and employees, have all
+19 of the rights of visitation, inspection, examination, and access to places, property,
+20 containers, records, rule-making authority, and prosecution, as are provided in Title 38
+21 title 38 or in this title.
+22 Section 8. That § 39-1-1.1 be REPEALED.
+23 The Division of Legal and Regulatory Services of the Department of Public Safety
+24 shall perform the functions previously performed by the Department of Agriculture
+25 pursuant to chapters 39-4 and 39-13, except the authority to regulate bottled water
+26 quality which the Department of Agriculture and Natural Resources shall perform.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

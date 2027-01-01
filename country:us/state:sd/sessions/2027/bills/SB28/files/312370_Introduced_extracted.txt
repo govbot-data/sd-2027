@@ -1,0 +1,39 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.423.17 102nd Legislative Session 28
+2027 South Dakota Legislature
+Senate Bill 28
+Introduced by: The Chair of the Committee on Transportation at the request of the Department of Transportation
+1 An Act to modify provisions related to nonconforming outdoor advertising to comply
+2 with federal regulations.
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+4 Section 1. It is the intention of the South Dakota Legislature to establish the definition of
+5 destroyed outdoor advertising for a nonconforming sign, display, or device, as is required to
+6 be done pursuant to 23 C.F.R. § 750.707(d)(6)(i) (January 1, 2027).
+7 Section 2. That § 31-29-82 be AMENDED:
+8 31-29-82. A sign, display, or device not required to be removed, or until the time
+9 of actual removal, may be used and may be repaired if the expense of ordinary and
+10 customary maintenance, does not exceed fifty percent of the depreciated value of the sign
+11 or if the same has not been damaged beyond fifty percent of its depreciated value by an
+12 act of God maintained until removal is required by the provisions of this chapter.
+13 Maintenance and repair of any nonconforming sign, display, or device may be performed
+14 only if the expense of doing so does not exceed fifty percent of its replacement cost.
+15 Expenses of repair, expenses of maintenance, and the replacement cost must be
+16 determined by the fair market value of the materials exclusive of labor, real property, and
+17 permit costs. If a nonconforming sign, display, or device is damaged by any cause in
+18 excess of fifty percent of its replacement cost, the sign owner is prohibited from repairing
+19 or maintaining it, and the nonconforming sign, display, or device must be removed
+20 pursuant to § 31-29-63.1.
+21 A nonconforming sign, display, or device may not be altered in any manner that
+22 increases the size of the sign, display, or device in excess of the original nonconforming
+23 use or materially changes the composition of the sign, display, or device.
+Underscores indicate new language.
+Overstrikes indicate deleted language.

@@ -1,0 +1,33 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+27.224.9 102nd Legislative Session 1018
+2027 South Dakota Legislature
+House Bill 1018
+Introduced by: The Chair of the Committee on Transportation at the request of the Department of Public Safety
+1 An Act to amend certain driver licensing testing requirements.
+2 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:
+3 Section 1. That § 32-12-18 be AMENDED:
+4 32-12-18. No person may apply for any driver license until the licensee surrenders
+5 to the Department of Public Safety all valid driver licenses in the licensee's possession
+6 issued to the licensee by this state or any other jurisdiction. All The department shall
+7 cancel all surrendered licenses issued by this state shall be canceled and and destroy all
+8 surrendered licenses issued by another jurisdiction shall be destroyed by the department.
+9 The department shall notify the issuing jurisdiction shall be notified that the licensee has
+10 applied for a driver license in a new jurisdiction this state. No person may have more than
+11 one valid driver license at any time. If any person, after having surrendered all valid driver
+12 licenses in that person's possession, fails to pass the test of that person's ability to read
+13 and understand highway signs regulating, warning, and directing traffic, and of that
+14 person's knowledge of the traffic laws of this state, then the Department of Public Safety
+15 shall issue a temporary permit which entitles the person to continue to drive for a period
+16 of thirty days. If an expired driver license is surrendered, the person shall must take the
+17 knowledge test as required by § 32-12-4.
+Underscores indicate new language.
+Overstrikes indicate deleted language.
